@@ -1,0 +1,11 @@
+{
+ "records": 2100,
+ "unique_responses": 582,
+ "judged_answers": 123,
+ "rtype_unparsed": 0,
+ "correct_unparsed": 0,
+ "support_unparsed": 0,
+ "support_jobs": 123,
+ "seconds": 73.5,
+ "judge": "openai/gpt-oss-20b@6cee5e81ee83917806bbde320786a8fb61efebee reasoning_effort=low temperature=0"
+}

@@ -1,0 +1,18 @@
+NodeName=nlpgpu04 Arch=x86_64 CoresPerSocket=16 
+   CPUAlloc=0 CPUEfctv=64 CPUTot=64 CPULoad=0.12
+   AvailableFeatures=node04,nlpgpu04,amd,GA102GL,ampere,48GBgpu
+   Gres=gpu:7(S:0-1)
+   OS=Linux 6.12.0-160000.41-default #1 SMP PREEMPT_DYNAMIC Tue Nov  3 12:52:17 UTC 2026 (c837330) 
+   RealMemory=512766 AllocMem=0 FreeMem=506269 Sockets=2 Boards=1
+NodeName=nlpgpu05 Arch=x86_64 CoresPerSocket=16 
+   CPUAlloc=50 CPUEfctv=64 CPUTot=64 CPULoad=15.51
+   AvailableFeatures=node05,nlpgpu05,amd,GA102GL,ampere,48GBgpu
+   Gres=gpu:8(S:0-1)
+   OS=Linux 6.12.0-160000.40-default #1 SMP PREEMPT_DYNAMIC Thu Oct 22 09:10:19 UTC 2026 (3fd31e5) 
+   RealMemory=512766 AllocMem=362496 FreeMem=198235 Sockets=2 Boards=1
+NodeName=nlpgpu10 Arch=x86_64 CoresPerSocket=16 
+   CPUAlloc=34 CPUEfctv=64 CPUTot=64 CPULoad=8.28
+   AvailableFeatures=node10,nlpgpu10,amd,GA102GL,ampere,48GBgpu
+   Gres=gpu:8(S:0-1)
+   OS=Linux 6.12.0-160000.40-default #1 SMP PREEMPT_DYNAMIC Thu Oct 22 09:10:19 UTC 2026 (3fd31e5) 
+   RealMemory=1025532 AllocMem=514048 FreeMem=73284 Sockets=2 Boards=1

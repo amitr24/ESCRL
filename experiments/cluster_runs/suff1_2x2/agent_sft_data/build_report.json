@@ -1,0 +1,35 @@
+{
+ "datasets": {
+  "bcp": {
+   "train_questions_considered": 457,
+   "trajectories": {
+    "train:ABSTAIN": 233,
+    "train:ANSWER": 233,
+    "val:ABSTAIN": 14,
+    "val:ANSWER": 14
+   }
+  },
+  "musique": {
+   "train_questions_considered": 595,
+   "trajectories": {
+    "train:ABSTAIN": 280,
+    "train:ANSWER": 280,
+    "val:ABSTAIN": 25,
+    "val:ANSWER": 25
+   }
+  }
+ },
+ "excluded": {
+  "irr_screen_conflict": 288,
+  "restored_screen_conflict": 270,
+  "intact_screen_conflict": 285,
+  "pair_incomplete": 457,
+  "ineligible": 41,
+  "suff_plan_failed": 682,
+  "nec_screen_conflict": 17,
+  "nec_screen_unknown": 5,
+  "restored_screen_unknown": 2,
+  "question_contains_answer": 2
+ },
+ "fallback_suff_condition": 139
+}

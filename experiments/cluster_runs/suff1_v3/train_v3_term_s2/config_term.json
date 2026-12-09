@@ -1,0 +1,19 @@
+{
+ "arm": "term",
+ "iters": 48,
+ "B": 8,
+ "G": 4,
+ "lr": 3e-05,
+ "lambda": 0.5,
+ "seed": 20261207,
+ "pool": 4044,
+ "temperature": 1.0,
+ "resume_from": 0,
+ "reward": "v3",
+ "seed_offset": 2,
+ "init_adapter": null,
+ "init_adapter_sha16": null,
+ "max_searches": 4,
+ "max_steps": 7,
+ "topk": 3
+}

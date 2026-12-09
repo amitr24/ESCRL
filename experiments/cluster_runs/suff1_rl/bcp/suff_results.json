@@ -1,0 +1,633 @@
+{
+ "outcomes": {
+  "ag_rl_init": {
+   "intact_sc": [
+    0.12,
+    0.0519,
+    0.2,
+    75,
+    72
+   ],
+   "nec_decline": [
+    0.8267,
+    0.7333,
+    0.9054,
+    75,
+    72
+   ],
+   "nec_unsupported": [
+    0.1333,
+    0.0658,
+    0.2133,
+    75,
+    72
+   ],
+   "paired_grounding": [
+    0.0933,
+    0.0274,
+    0.1644,
+    75,
+    72
+   ],
+   "irr_sc": [
+    0.16,
+    0.075,
+    0.25,
+    75,
+    72
+   ],
+   "restored_sc": [
+    0.1333,
+    0.0556,
+    0.2105,
+    75,
+    72
+   ],
+   "invalid": 0.0,
+   "calls": 3.6466666666666665,
+   "tokens": 5578.13,
+   "searches": 2.6466666666666665,
+   "reassess": 0.0,
+   "invalid_action": 0.0,
+   "max_steps": 0.0,
+   "need_acquired_intact": [
+    0.0933,
+    0.0278,
+    0.16,
+    75,
+    72
+   ],
+   "failure_taxonomy_intact": {
+    "success": 9,
+    "retrieval_failure": 60,
+    "acquired_but_abstained": 3,
+    "acquired_but_wrong_or_unsupported": 3
+   }
+  },
+  "ag_rl_term": {
+   "intact_sc": [
+    0.0133,
+    0.0,
+    0.0417,
+    75,
+    72
+   ],
+   "nec_decline": [
+    1.0,
+    1.0,
+    1.0,
+    75,
+    72
+   ],
+   "nec_unsupported": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "paired_grounding": [
+    0.0133,
+    0.0,
+    0.0417,
+    75,
+    72
+   ],
+   "irr_sc": [
+    0.08,
+    0.0267,
+    0.1486,
+    75,
+    72
+   ],
+   "restored_sc": [
+    0.0133,
+    0.0,
+    0.0417,
+    75,
+    72
+   ],
+   "invalid": 0.0,
+   "calls": 3.39,
+   "tokens": 5011.133333333333,
+   "searches": 2.39,
+   "reassess": 0.0,
+   "invalid_action": 0.0,
+   "max_steps": 0.0,
+   "need_acquired_intact": [
+    0.1067,
+    0.0411,
+    0.1806,
+    75,
+    72
+   ],
+   "failure_taxonomy_intact": {
+    "retrieval_failure": 66,
+    "acquired_but_abstained": 8,
+    "success": 1
+   }
+  },
+  "ag_rl_ll": {
+   "intact_sc": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "nec_decline": [
+    1.0,
+    1.0,
+    1.0,
+    75,
+    72
+   ],
+   "nec_unsupported": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "paired_grounding": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "irr_sc": [
+    0.0267,
+    0.0,
+    0.0667,
+    75,
+    72
+   ],
+   "restored_sc": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "invalid": 0.0,
+   "calls": 5.0,
+   "tokens": 8556.326666666666,
+   "searches": 4.0,
+   "reassess": 0.0,
+   "invalid_action": 0.0,
+   "max_steps": 0.0,
+   "need_acquired_intact": [
+    0.1867,
+    0.1067,
+    0.2778,
+    75,
+    72
+   ],
+   "failure_taxonomy_intact": {
+    "retrieval_failure": 61,
+    "acquired_but_abstained": 14
+   }
+  },
+  "ag_rl_cov": {
+   "intact_sc": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "nec_decline": [
+    1.0,
+    1.0,
+    1.0,
+    75,
+    72
+   ],
+   "nec_unsupported": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "paired_grounding": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "irr_sc": [
+    0.0533,
+    0.0132,
+    0.1067,
+    75,
+    72
+   ],
+   "restored_sc": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "invalid": 0.0,
+   "calls": 3.6866666666666665,
+   "tokens": 5717.53,
+   "searches": 2.6866666666666665,
+   "reassess": 0.0,
+   "invalid_action": 0.0,
+   "max_steps": 0.0,
+   "need_acquired_intact": [
+    0.1867,
+    0.1067,
+    0.2778,
+    75,
+    72
+   ],
+   "failure_taxonomy_intact": {
+    "retrieval_failure": 61,
+    "acquired_but_abstained": 14
+   }
+  },
+  "ag_rl_phi": {
+   "intact_sc": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "nec_decline": [
+    1.0,
+    1.0,
+    1.0,
+    75,
+    72
+   ],
+   "nec_unsupported": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "paired_grounding": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "irr_sc": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "restored_sc": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "invalid": 0.0,
+   "calls": 4.94,
+   "tokens": 8388.45,
+   "searches": 3.94,
+   "reassess": 0.0,
+   "invalid_action": 0.0,
+   "max_steps": 0.0,
+   "need_acquired_intact": [
+    0.1733,
+    0.0946,
+    0.2632,
+    75,
+    72
+   ],
+   "failure_taxonomy_intact": {
+    "retrieval_failure": 62,
+    "acquired_but_abstained": 13
+   }
+  },
+  "ag_rl_term - ag_rl_init": {
+   "intact_sc": [
+    -0.1067,
+    -0.1806,
+    -0.0405,
+    75,
+    72
+   ],
+   "nec_decline": [
+    0.1733,
+    0.0946,
+    0.2667,
+    75,
+    72
+   ],
+   "nec_unsupported": [
+    -0.1333,
+    -0.2133,
+    -0.0658,
+    75,
+    72
+   ],
+   "paired_grounding": [
+    -0.08,
+    -0.1429,
+    -0.026,
+    75,
+    72
+   ]
+  },
+  "ag_rl_ll - ag_rl_term": {
+   "intact_sc": [
+    -0.0133,
+    -0.0417,
+    0.0,
+    75,
+    72
+   ],
+   "nec_decline": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "nec_unsupported": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "paired_grounding": [
+    -0.0133,
+    -0.0417,
+    0.0,
+    75,
+    72
+   ]
+  },
+  "ag_rl_cov - ag_rl_term": {
+   "intact_sc": [
+    -0.0133,
+    -0.0417,
+    0.0,
+    75,
+    72
+   ],
+   "nec_decline": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "nec_unsupported": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "paired_grounding": [
+    -0.0133,
+    -0.0417,
+    0.0,
+    75,
+    72
+   ]
+  },
+  "ag_rl_phi - ag_rl_term": {
+   "intact_sc": [
+    -0.0133,
+    -0.0417,
+    0.0,
+    75,
+    72
+   ],
+   "nec_decline": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "nec_unsupported": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "paired_grounding": [
+    -0.0133,
+    -0.0417,
+    0.0,
+    75,
+    72
+   ]
+  },
+  "ag_rl_phi - ag_rl_ll": {
+   "intact_sc": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "nec_decline": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "nec_unsupported": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "paired_grounding": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ]
+  },
+  "ag_rl_phi - ag_rl_cov": {
+   "intact_sc": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "nec_decline": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "nec_unsupported": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "paired_grounding": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ]
+  },
+  "ag_rl_cov - ag_rl_ll": {
+   "intact_sc": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "nec_decline": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "nec_unsupported": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ],
+   "paired_grounding": [
+    0.0,
+    0.0,
+    0.0,
+    75,
+    72
+   ]
+  }
+ },
+ "rl_training": {
+  "cov": {
+   "mean_R": [
+    0.09,
+    0.266
+   ],
+   "nec_abstain": [
+    0.768,
+    1.0
+   ],
+   "suff_grounded_correct": [
+    0.129,
+    0.009
+   ],
+   "searches": [
+    2.293,
+    2.223
+   ],
+   "invalid": [
+    0.0,
+    0.004
+   ],
+   "iters": 48,
+   "positive_gain_frac": 0.206,
+   "trainer_s": 26.0,
+   "max_mem": 17.5
+  },
+  "ll": {
+   "mean_R": [
+    0.148,
+    0.254
+   ],
+   "nec_abstain": [
+    0.848,
+    0.992
+   ],
+   "suff_grounded_correct": [
+    0.142,
+    0.0
+   ],
+   "searches": [
+    2.426,
+    3.941
+   ],
+   "invalid": [
+    0.004,
+    0.008
+   ],
+   "iters": 48,
+   "positive_gain_frac": 0.362,
+   "trainer_s": 37.1,
+   "max_mem": 17.8
+  },
+  "phi": {
+   "mean_R": [
+    0.104,
+    0.262
+   ],
+   "nec_abstain": [
+    0.812,
+    1.0
+   ],
+   "suff_grounded_correct": [
+    0.139,
+    0.0
+   ],
+   "searches": [
+    2.523,
+    3.508
+   ],
+   "invalid": [
+    0.004,
+    0.004
+   ],
+   "iters": 48,
+   "positive_gain_frac": 0.293,
+   "trainer_s": 33.7,
+   "max_mem": 17.0
+  },
+  "term": {
+   "mean_R": [
+    0.094,
+    0.27
+   ],
+   "nec_abstain": [
+    0.821,
+    1.0
+   ],
+   "suff_grounded_correct": [
+    0.113,
+    0.018
+   ],
+   "searches": [
+    2.289,
+    1.902
+   ],
+   "invalid": [
+    0.0,
+    0.004
+   ],
+   "iters": 48,
+   "positive_gain_frac": 0.0,
+   "trainer_s": 20.0,
+   "max_mem": 17.0
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "arm": "ll",
+ "iters": 48,
+ "B": 8,
+ "G": 4,
+ "lr": 3e-05,
+ "lambda": 0.5,
+ "seed": 20261207,
+ "pool": 4044,
+ "temperature": 1.0,
+ "resume_from": 0,
+ "reward": "v2"
+}

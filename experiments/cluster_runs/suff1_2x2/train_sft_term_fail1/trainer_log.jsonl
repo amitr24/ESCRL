@@ -1,0 +1,1 @@
+{"init": true, "init_adapter": "@ESCRL_ROOT@/runs/suff1_2x2/agent_sft/adapter", "n_tensors": 392, "lora_B_absmean": 0.0006183829116670662, "base_rank": 16, "alpha": 32}

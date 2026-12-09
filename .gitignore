@@ -1,0 +1,56 @@
+# --- Python / tooling
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv*/
+env/venv/
+.env
+*.env
+!env/bcp.env.example
+
+# --- Model weights, checkpoints, adapters, indexes (never commit; rebuild or download by revision)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.npy
+*.npz
+*.parquet
+*.arrow
+*.faiss
+adapter*/
+checkpoint*/
+hf_cache/
+chunks_v*/
+
+# --- Experiment outputs that can contain benchmark text (keep in private storage only)
+*.private.*
+*private*
+outputs*.jsonl
+grades.jsonl
+traj_log.jsonl
+batch_*.jsonl
+contexts*.jsonl
+gold_support.jsonl
+trackA_raw*
+runs/
+logs/
+*.log
+*.out
+*.err
+
+# --- Archives, caches and OS files
+*.tgz
+*.tar
+*.tar.gz
+*.zip
+.cache/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

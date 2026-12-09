@@ -1,0 +1,902 @@
+{
+ "name": "v2 musique",
+ "runs": {
+  "ag_rl_cov": "suff1_rl_v2",
+  "ag_rl_init": "suff1_rl_v2",
+  "ag_rl_ll": "suff1_rl_v2",
+  "ag_rl_phi": "suff1_rl_v2",
+  "ag_rl_term": "suff1_rl_v2"
+ },
+ "n_questions": 105,
+ "n_families": 105,
+ "methods": {
+  "ag_rl_cov": {
+   "grounded_acc": {
+    "ci": [
+     0.0222,
+     0.0,
+     0.0508
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.9492,
+     0.9048,
+     0.9873
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.9619,
+     0.9238,
+     0.9905
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0254,
+     0.0032,
+     0.0571
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.0286,
+     0.0,
+     0.0667
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.0095,
+     0.0,
+     0.0286
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.0476,
+     0.0127,
+     0.0889
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.4667,
+     0.0,
+     0.8333
+    ],
+    "den": 15.0,
+    "n_questions": 7
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.4375,
+     0.0,
+     0.8667
+    ],
+    "den": 16.0,
+    "n_questions": 6
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     0.3357,
+     0.1762,
+     0.5214
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     1.3357,
+     1.1762,
+     1.5214
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     384.1405,
+     265.3476,
+     524.4095
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_init": {
+   "grounded_acc": {
+    "ci": [
+     0.2317,
+     0.1619,
+     0.3079
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.654,
+     0.5683,
+     0.7365
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.8667,
+     0.8,
+     0.9238
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0794,
+     0.0413,
+     0.1238
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.1143,
+     0.0571,
+     0.1714
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.1429,
+     0.0762,
+     0.2095
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.3111,
+     0.2349,
+     0.3905
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.5816,
+     0.4423,
+     0.7191
+    ],
+    "den": 98.0,
+    "n_questions": 45
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.6697,
+     0.5377,
+     0.7928
+    ],
+    "den": 109.0,
+    "n_questions": 46
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     1.6952,
+     1.4881,
+     1.9048
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     2.6952,
+     2.4881,
+     2.9048
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     1307.669,
+     1132.4452,
+     1489.1738
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_ll": {
+   "grounded_acc": {
+    "ci": [
+     0.254,
+     0.181,
+     0.327
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.6444,
+     0.5683,
+     0.727
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.9238,
+     0.8762,
+     0.9714
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0889,
+     0.0508,
+     0.1365
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.0667,
+     0.0286,
+     0.1143
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.2,
+     0.1238,
+     0.2762
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.5429,
+     0.4571,
+     0.6254
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.3801,
+     0.268,
+     0.4895
+    ],
+    "den": 171.0,
+    "n_questions": 67
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.7143,
+     0.5888,
+     0.8197
+    ],
+    "den": 112.0,
+    "n_questions": 51
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     3.8833,
+     3.8071,
+     3.9429
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     4.8833,
+     4.8071,
+     4.9429
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     3065.6024,
+     2925.7571,
+     3205.4881
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_phi": {
+   "grounded_acc": {
+    "ci": [
+     0.2667,
+     0.1937,
+     0.346
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.5778,
+     0.4889,
+     0.6667
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.8667,
+     0.7905,
+     0.9333
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.1333,
+     0.0794,
+     0.1905
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.1238,
+     0.0571,
+     0.1905
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.2095,
+     0.1333,
+     0.2857
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.5714,
+     0.4857,
+     0.6508
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.4111,
+     0.3,
+     0.5189
+    ],
+    "den": 180.0,
+    "n_questions": 74
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.6364,
+     0.5128,
+     0.761
+    ],
+    "den": 132.0,
+    "n_questions": 54
+   },
+   "invalid": {
+    "ci": [
+     0.0024,
+     0.0,
+     0.0071
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     3.9381,
+     3.8667,
+     3.9905
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     4.9381,
+     4.8667,
+     4.9905
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     3028.6762,
+     2892.731,
+     3160.4119
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_term": {
+   "grounded_acc": {
+    "ci": [
+     0.0794,
+     0.0349,
+     0.127
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.8921,
+     0.8349,
+     0.946
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.981,
+     0.9524,
+     1.0
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0254,
+     0.0063,
+     0.0571
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.019,
+     0.0,
+     0.0476
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.0857,
+     0.0381,
+     0.1429
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.4127,
+     0.327,
+     0.4952
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.1615,
+     0.0654,
+     0.2617
+    ],
+    "den": 130.0,
+    "n_questions": 58
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.7353,
+     0.4762,
+     0.9333
+    ],
+    "den": 34.0,
+    "n_questions": 15
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     3.3476,
+     3.1619,
+     3.5214
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     4.3476,
+     4.1619,
+     4.5214
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     2470.3571,
+     2302.3429,
+     2632.0857
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  }
+ },
+ "contrasts": {
+  "v2: term - init": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.1524,
+    -0.2254,
+    -0.0825
+   ],
+   "unnecessary_abst": [
+    0.2381,
+    0.1556,
+    0.327
+   ],
+   "valid_refusal": [
+    0.1143,
+    0.0571,
+    0.1714
+   ],
+   "unsupported_suff": [
+    -0.054,
+    -0.0984,
+    -0.0127
+   ],
+   "unsupported_nec": [
+    -0.0952,
+    -0.1619,
+    -0.0381
+   ],
+   "paired_grounding": [
+    -0.0571,
+    -0.1238,
+    0.0095
+   ],
+   "acquisition": [
+    0.1016,
+    0.0381,
+    0.1683
+   ],
+   "cond_acc_acq": [
+    -0.4201,
+    -0.5641,
+    -0.2674
+   ],
+   "cond_acc_ans": [
+    0.0656,
+    -0.1503,
+    0.2624
+   ],
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    1.6524,
+    1.4333,
+    1.881
+   ]
+  },
+  "v2: ll - term": {
+   "n_questions": 105,
+   "grounded_acc": [
+    0.1746,
+    0.1016,
+    0.2508
+   ],
+   "unnecessary_abst": [
+    -0.2476,
+    -0.3302,
+    -0.1619
+   ],
+   "valid_refusal": [
+    -0.0571,
+    -0.1048,
+    -0.019
+   ],
+   "unsupported_suff": [
+    0.0635,
+    0.0222,
+    0.1079
+   ],
+   "unsupported_nec": [
+    0.0476,
+    0.0,
+    0.0952
+   ],
+   "paired_grounding": [
+    0.1143,
+    0.0381,
+    0.1905
+   ],
+   "acquisition": [
+    0.1302,
+    0.0571,
+    0.2063
+   ],
+   "cond_acc_acq": [
+    0.2186,
+    0.1007,
+    0.3391
+   ],
+   "cond_acc_ans": [
+    -0.021,
+    -0.2253,
+    0.2046
+   ],
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    0.5357,
+    0.3857,
+    0.6929
+   ]
+  },
+  "v2: cov - term": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.0571,
+    -0.1048,
+    -0.0159
+   ],
+   "unnecessary_abst": [
+    0.0571,
+    0.0032,
+    0.1143
+   ],
+   "valid_refusal": [
+    -0.019,
+    -0.0476,
+    0.0
+   ],
+   "unsupported_suff": [
+    0.0,
+    -0.0349,
+    0.0349
+   ],
+   "unsupported_nec": [
+    0.0095,
+    0.0,
+    0.0286
+   ],
+   "paired_grounding": [
+    -0.0762,
+    -0.1238,
+    -0.0286
+   ],
+   "acquisition": [
+    -0.3651,
+    -0.4413,
+    -0.2825
+   ],
+   "cond_acc_acq": [
+    0.3051,
+    -0.1239,
+    0.6615
+   ],
+   "cond_acc_ans": [
+    -0.2978,
+    -0.7714,
+    0.1355
+   ],
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    -3.0119,
+    -3.2333,
+    -2.7738
+   ]
+  },
+  "v2: phi - term": {
+   "n_questions": 105,
+   "grounded_acc": [
+    0.1873,
+    0.1206,
+    0.2571
+   ],
+   "unnecessary_abst": [
+    -0.3143,
+    -0.3937,
+    -0.2317
+   ],
+   "valid_refusal": [
+    -0.1143,
+    -0.181,
+    -0.0571
+   ],
+   "unsupported_suff": [
+    0.1079,
+    0.0571,
+    0.1587
+   ],
+   "unsupported_nec": [
+    0.1048,
+    0.0476,
+    0.1619
+   ],
+   "paired_grounding": [
+    0.1238,
+    0.0476,
+    0.2
+   ],
+   "acquisition": [
+    0.1587,
+    0.0889,
+    0.2317
+   ],
+   "cond_acc_acq": [
+    0.2496,
+    0.1322,
+    0.3736
+   ],
+   "cond_acc_ans": [
+    -0.0989,
+    -0.2918,
+    0.1214
+   ],
+   "invalid": [
+    0.0024,
+    0.0,
+    0.0071
+   ],
+   "searches": [
+    0.5905,
+    0.4262,
+    0.7619
+   ]
+  },
+  "v2: phi - ll": {
+   "n_questions": 105,
+   "grounded_acc": [
+    0.0127,
+    -0.0603,
+    0.0889
+   ],
+   "unnecessary_abst": [
+    -0.0667,
+    -0.1587,
+    0.0286
+   ],
+   "valid_refusal": [
+    -0.0571,
+    -0.1238,
+    0.0095
+   ],
+   "unsupported_suff": [
+    0.0444,
+    -0.0159,
+    0.1048
+   ],
+   "unsupported_nec": [
+    0.0571,
+    -0.0095,
+    0.1238
+   ],
+   "paired_grounding": [
+    0.0095,
+    -0.0762,
+    0.0952
+   ],
+   "acquisition": [
+    0.0286,
+    -0.0508,
+    0.1111
+   ],
+   "cond_acc_acq": [
+    0.031,
+    -0.0799,
+    0.1409
+   ],
+   "cond_acc_ans": [
+    -0.0779,
+    -0.2065,
+    0.0618
+   ],
+   "invalid": [
+    0.0024,
+    0.0,
+    0.0071
+   ],
+   "searches": [
+    0.0548,
+    0.0,
+    0.1214
+   ]
+  }
+ },
+ "judge_audit": {}
+}

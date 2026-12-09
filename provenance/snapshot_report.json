@@ -1,0 +1,208 @@
+{
+ "placeholder": "@ESCRL_ROOT@",
+ "root_literal_replaced": "/mnt/nlpgpu-io1/data/amitr24/bcp_gpu_v2",
+ "snapshots": {
+  "anchor": {
+   "files": 1,
+   "identical_to_src": 1,
+   "crlf": [],
+   "override": [],
+   "excluded": []
+  },
+  "bl1": {
+   "files": 31,
+   "identical_to_src": 30,
+   "crlf": [
+    "baselines/bl_check.py",
+    "baselines/bl_grade.py",
+    "baselines/bl_prompts.py",
+    "baselines/bl_run.py",
+    "baselines/test_bl.py",
+    "cf/cf_common.py",
+    "data_shared/build_musique_shared.py",
+    "data_shared/shared_bcp_v1.json",
+    "manifests/exposure_awa_rl_val1k.json"
+   ],
+   "override": [
+    "baselines/bl_summarize.py"
+   ],
+   "excluded": []
+  },
+  "bl1_v4": {
+   "files": 30,
+   "identical_to_src": 0,
+   "crlf": [],
+   "override": [],
+   "excluded": [
+    "anchor/anchor_rule.py",
+    "baselines/bl_array.sbatch",
+    "baselines/bl_check.py",
+    "baselines/bl_grade.py",
+    "baselines/bl_grade.sbatch",
+    "baselines/bl_prompts.py",
+    "baselines/bl_run.py",
+    "baselines/bl_summarize.py",
+    "baselines/test_bl.py",
+    "cf/cf_common.py",
+    "data_shared/audit_packet.py",
+    "data_shared/audit_score.py",
+    "data_shared/bcp_manifest.py",
+    "data_shared/build_musique_shared.py",
+    "data_shared/ds_build.sbatch",
+    "data_shared/gold_support.py",
+    "data_shared/gold_support.sbatch",
+    "data_shared/make_bcp_split.py",
+    "data_shared/shared_bcp_v1.json",
+    "launch_bl1.sh",
+    "manifests/exposure_awa_rl_val1k.json",
+    "manifests/musique_fresh_v2.jsonl",
+    "scripts/awa_exposure.py",
+    "train/make_train_data.py",
+    "train/test_train.py",
+    "train/train_eval.sbatch",
+    "train/train_full_arm.sbatch",
+    "train/train_full_sft.sbatch",
+    "train/train_lora.py",
+    "train/train_smoke.sbatch"
+   ],
+   "excluded_reason": "superseded pre-smoke BL-1 backup"
+  },
+  "cf": {
+   "files": 8,
+   "identical_to_src": 0,
+   "crlf": [],
+   "override": [],
+   "excluded": [
+    "build_cf_contexts.py",
+    "cf_analyze.py",
+    "cf_build.sbatch",
+    "cf_common.py",
+    "cf_gpu.sbatch",
+    "cf_methods.py",
+    "cf_score.py",
+    "grade_cf.py"
+   ],
+   "excluded_reason": "CF-1 v1 study code (not part of ESCRL)"
+  },
+  "cf2": {
+   "files": 10,
+   "identical_to_src": 3,
+   "crlf": [
+    "build_cf_contexts.py",
+    "cf_common.py"
+   ],
+   "override": [],
+   "excluded": [
+    "cf_analyze.py",
+    "cf_extended_qids.json",
+    "cf_grade.sbatch",
+    "cf_methods.py",
+    "cf_score.py",
+    "cf_score_array.sbatch",
+    "grade_cf.py"
+   ],
+   "excluded_reason": "CF-1 study code (not part of ESCRL)"
+  },
+  "retrieval": {
+   "files": 15,
+   "identical_to_src": 15,
+   "crlf": [
+    "embed_chunks.py"
+   ],
+   "override": [],
+   "excluded": []
+  },
+  "suff1": {
+   "files": 34,
+   "identical_to_src": 25,
+   "crlf": [
+    "baselines/bl_check.py",
+    "baselines/bl_grade.py",
+    "baselines/bl_prompts.py",
+    "baselines/bl_run.py",
+    "baselines/test_bl.py",
+    "cf/cf_common.py",
+    "data_shared/shared_bcp_v1.json"
+   ],
+   "override": [
+    "suff/README_suff1.md",
+    "suff/d_trainer.py",
+    "suff/test_suff.py",
+    "suff/track_d.py",
+    "suff_v1_backup/README_suff1.md",
+    "suff_v1_backup/d_trainer.py",
+    "suff_v1_backup/suff_d.sbatch",
+    "suff_v1_backup/test_suff.py",
+    "suff_v1_backup/track_d.py"
+   ],
+   "excluded": []
+  },
+  "suff1_2x2": {
+   "files": 33,
+   "identical_to_src": 27,
+   "crlf": [
+    "baselines/bl_check.py",
+    "baselines/bl_grade.py",
+    "baselines/bl_prompts.py",
+    "baselines/bl_run.py",
+    "baselines/test_bl.py",
+    "cf/cf_common.py",
+    "data_shared/shared_bcp_v1.json"
+   ],
+   "override": [
+    "suff/agent_sft_data.py.pre_fix2",
+    "suff/d2x2_analyze.py",
+    "suff/d2x2_analyze.py.pre_fix1",
+    "suff/test_suff.py",
+    "suff/test_suff.py.pre_fix2",
+    "suff/track_d.py"
+   ],
+   "excluded": []
+  },
+  "suff1_v3": {
+   "files": 37,
+   "identical_to_src": 27,
+   "crlf": [
+    "baselines/bl_check.py",
+    "baselines/bl_grade.py",
+    "baselines/bl_prompts.py",
+    "baselines/bl_run.py",
+    "baselines/test_bl.py",
+    "cf/cf_common.py",
+    "data_shared/shared_bcp_v1.json"
+   ],
+   "override": [
+    "suff/agent_sft_data.py.pre_fix2",
+    "suff/d2x2_analyze.py",
+    "suff/d2x2_analyze.py.pre_fix1",
+    "suff/launch_v3.sh",
+    "suff/test_suff.py",
+    "suff/test_suff.py.pre_fix2",
+    "suff/track_d.py",
+    "suff/v3_grade.sbatch",
+    "suff/v3_rescore.py",
+    "suff/v3_rl.sbatch"
+   ],
+   "excluded": []
+  },
+  "suff1_v4": {
+   "files": 37,
+   "identical_to_src": 34,
+   "crlf": [
+    "baselines/bl_check.py",
+    "baselines/bl_grade.py",
+    "baselines/bl_prompts.py",
+    "baselines/bl_run.py",
+    "baselines/test_bl.py",
+    "cf/cf_common.py",
+    "data_shared/shared_bcp_v1.json"
+   ],
+   "override": [
+    "suff/agent_sft_data.py.pre_fix2",
+    "suff/d2x2_analyze.py.pre_fix1",
+    "suff/test_suff.py.pre_fix2"
+   ],
+   "excluded": []
+  }
+ }
+}

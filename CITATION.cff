@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the independent-study report."
+title: "Commitment Without Support: Evidence-State Consistency for LLM Search Agents (ESCRL)"
+type: software
+authors:
+  - family-names: Ramasubramanian
+    given-names: Amit
+    affiliation: University of Pennsylvania
+date-released: 2026-12-09
+version: 0.1.0
+keywords:
+  - retrieval-augmented generation
+  - search agents
+  - evidence sufficiency
+  - reinforcement learning
+  - reward shaping
+preferred-citation:
+  type: report
+  title: "Commitment Without Support: Evidence-State Consistency for LLM Search Agents"
+  authors:
+    - family-names: Ramasubramanian
+      given-names: Amit
+  institution:
+    name: University of Pennsylvania
+  year: 2026
+  notes: "Independent study report."

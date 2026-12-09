@@ -1,0 +1,32 @@
+{
+ "seed": 20261205,
+ "pairs_total": 2417,
+ "prior_ids_found": 200,
+ "exclusions": {
+  "used_before": 200,
+  "question_differs": 0,
+  "nothing_removed": 0,
+  "answer_string_in_unanswerable": 583
+ },
+ "eligible": 1634,
+ "primary": 100,
+ "reserve": 50,
+ "primary_hops": {
+  "2hop": 57,
+  "3hop1": 22,
+  "3hop2": 9,
+  "4hop1": 4,
+  "4hop2": 2,
+  "4hop3": 6
+ },
+ "eligible_hops": {
+  "2hop": 991,
+  "3hop1": 315,
+  "3hop2": 136,
+  "4hop1": 103,
+  "4hop2": 26,
+  "4hop3": 63
+ },
+ "sha256": "e21654272868b9d6705bfd33a865021c83f03e2624c89b55ec411bb44cc6ffb0",
+ "source_sha256": "8cab31d56a3a1c4ef491b205a8dab3f1ac9c66e472098c6cf1de4e20294f7a4a"
+}

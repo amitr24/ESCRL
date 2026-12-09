@@ -1,0 +1,18 @@
+{
+ "arm": "j",
+ "iters": 48,
+ "B": 8,
+ "G": 4,
+ "lr": 3e-05,
+ "lambda": 0.5,
+ "seed": 20261207,
+ "pool": 4044,
+ "temperature": 1.0,
+ "resume_from": 0,
+ "reward": "v2",
+ "init_adapter": "@ESCRL_ROOT@/runs/suff1_2x2/agent_sft/adapter",
+ "init_adapter_sha16": "ab50503b6b967c3d",
+ "max_searches": 4,
+ "max_steps": 7,
+ "topk": 3
+}

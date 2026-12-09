@@ -1,0 +1,5320 @@
+{
+ "name": "musique",
+ "runs": {
+  "ag_rl_base_init": "suff1_2x2",
+  "ag_rl_sft_init": "suff1_2x2",
+  "ag_rl_base_term": "suff1_2x2",
+  "ag_rl_base_j": "suff1_2x2",
+  "ag_rl_sft_term": "suff1_2x2",
+  "ag_rl_sft_j": "suff1_2x2",
+  "ag_rl_cov": "suff1_rl_v2",
+  "ag_rl_init": "suff1_rl_v2",
+  "ag_rl_ll": "suff1_rl_v2",
+  "ag_rl_phi": "suff1_rl_v2",
+  "ag_rl_reader_sft_init": "suff1_2x2",
+  "ag_rl_term": "suff1_rl_v2",
+  "ag_rl_v2_term_s1": "suff1_v3",
+  "ag_rl_v3_term_s0": "suff1_v3",
+  "ag_rl_v3_term_s1": "suff1_v3",
+  "ag_rl_v3_term_s2": "suff1_v3"
+ },
+ "n_questions": 105,
+ "n_families": 105,
+ "methods": {
+  "ag_rl_base_init": {
+   "grounded_acc": {
+    "ci": [
+     0.219,
+     0.1524,
+     0.2952
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.6508,
+     0.5651,
+     0.7302
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.8667,
+     0.8,
+     0.9238
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.1048,
+     0.0603,
+     0.1587
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.1238,
+     0.0667,
+     0.1905
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.1333,
+     0.0762,
+     0.2
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.3111,
+     0.2349,
+     0.3905
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.5408,
+     0.398,
+     0.6848
+    ],
+    "den": 98.0,
+    "n_questions": 45
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.6273,
+     0.4874,
+     0.7547
+    ],
+    "den": 110.0,
+    "n_questions": 46
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     1.6976,
+     1.4905,
+     1.9071
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     2.6976,
+     2.4905,
+     2.9071
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     1310.1738,
+     1134.3833,
+     1491.4048
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_sft_init": {
+   "grounded_acc": {
+    "ci": [
+     0.0571,
+     0.0222,
+     0.0984
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.9016,
+     0.854,
+     0.9429
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.981,
+     0.9524,
+     1.0
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0413,
+     0.0159,
+     0.073
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.0095,
+     0.0,
+     0.0286
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.0476,
+     0.0095,
+     0.0952
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.073,
+     0.0349,
+     0.1143
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.4783,
+     0.1923,
+     0.7778
+    ],
+    "den": 23.0,
+    "n_questions": 13
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.5806,
+     0.3077,
+     0.8333
+    ],
+    "den": 31.0,
+    "n_questions": 18
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     1.0095,
+     1.0,
+     1.0238
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     2.0095,
+     2.0,
+     2.0238
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     724.281,
+     699.831,
+     750.7381
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_base_term": {
+   "grounded_acc": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.2889,
+     0.2159,
+     0.3651
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 91.0,
+    "n_questions": 43
+   },
+   "cond_acc_ans": {
+    "ci": null,
+    "den": 0.0,
+    "n_questions": 0
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     2.0143,
+     1.7976,
+     2.2381
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     3.0143,
+     2.7976,
+     3.2381
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     1503.4429,
+     1330.3048,
+     1675.631
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_base_j": {
+   "grounded_acc": {
+    "ci": [
+     0.0349,
+     0.0127,
+     0.0667
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.9206,
+     0.8762,
+     0.9619
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.9714,
+     0.9333,
+     1.0
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0381,
+     0.0095,
+     0.073
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.019,
+     0.0,
+     0.0476
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.019,
+     0.0,
+     0.0476
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.5683,
+     0.4825,
+     0.6508
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.0503,
+     0.0112,
+     0.1017
+    ],
+    "den": 179.0,
+    "n_questions": 72
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.44,
+     0.1818,
+     0.75
+    ],
+    "den": 25.0,
+    "n_questions": 13
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     3.9595,
+     3.919,
+     3.9929
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     4.9595,
+     4.919,
+     4.9929
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     3085.35,
+     2954.6929,
+     3215.7762
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_sft_term": {
+   "grounded_acc": {
+    "ci": [
+     0.0444,
+     0.0127,
+     0.0857
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.946,
+     0.9048,
+     0.981
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.9905,
+     0.9714,
+     1.0
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0095,
+     0.0,
+     0.0254
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.0095,
+     0.0,
+     0.0286
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.0381,
+     0.0095,
+     0.0762
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.1048,
+     0.054,
+     0.1619
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.4242,
+     0.1429,
+     0.6977
+    ],
+    "den": 33.0,
+    "n_questions": 15
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.8235,
+     0.4706,
+     1.0
+    ],
+    "den": 17.0,
+    "n_questions": 8
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     1.2286,
+     1.119,
+     1.3571
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     2.2286,
+     2.119,
+     2.3571
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     877.9714,
+     795.3929,
+     972.6476
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_sft_j": {
+   "grounded_acc": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.0921,
+     0.0476,
+     0.1397
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 29.0,
+    "n_questions": 16
+   },
+   "cond_acc_ans": {
+    "ci": null,
+    "den": 0.0,
+    "n_questions": 0
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     2.0,
+     2.0,
+     2.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     746.6595,
+     721.0524,
+     771.9238
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_cov": {
+   "grounded_acc": {
+    "ci": [
+     0.0222,
+     0.0,
+     0.0508
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.9492,
+     0.9048,
+     0.9873
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.9619,
+     0.9238,
+     0.9905
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0254,
+     0.0032,
+     0.0571
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.0286,
+     0.0,
+     0.0667
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.0095,
+     0.0,
+     0.0286
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.0476,
+     0.0127,
+     0.0889
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.4667,
+     0.0,
+     0.8333
+    ],
+    "den": 15.0,
+    "n_questions": 7
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.4375,
+     0.0,
+     0.8667
+    ],
+    "den": 16.0,
+    "n_questions": 6
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     0.3357,
+     0.1762,
+     0.5214
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     1.3357,
+     1.1762,
+     1.5214
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     384.1405,
+     265.3476,
+     524.4095
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_init": {
+   "grounded_acc": {
+    "ci": [
+     0.2317,
+     0.1619,
+     0.3079
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.654,
+     0.5683,
+     0.7365
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.8667,
+     0.8,
+     0.9238
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0794,
+     0.0413,
+     0.1238
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.1143,
+     0.0571,
+     0.1714
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.1429,
+     0.0762,
+     0.2095
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.3111,
+     0.2349,
+     0.3905
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.5816,
+     0.4423,
+     0.7191
+    ],
+    "den": 98.0,
+    "n_questions": 45
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.6697,
+     0.5377,
+     0.7928
+    ],
+    "den": 109.0,
+    "n_questions": 46
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     1.6952,
+     1.4881,
+     1.9048
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     2.6952,
+     2.4881,
+     2.9048
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     1307.669,
+     1132.4452,
+     1489.1738
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_ll": {
+   "grounded_acc": {
+    "ci": [
+     0.254,
+     0.181,
+     0.327
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.6444,
+     0.5683,
+     0.727
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.9238,
+     0.8762,
+     0.9714
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0889,
+     0.0508,
+     0.1365
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.0667,
+     0.0286,
+     0.1143
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.2,
+     0.1238,
+     0.2762
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.5429,
+     0.4571,
+     0.6254
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.3801,
+     0.268,
+     0.4895
+    ],
+    "den": 171.0,
+    "n_questions": 67
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.7143,
+     0.5888,
+     0.8197
+    ],
+    "den": 112.0,
+    "n_questions": 51
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     3.8833,
+     3.8071,
+     3.9429
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     4.8833,
+     4.8071,
+     4.9429
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     3065.6024,
+     2925.7571,
+     3205.4881
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_phi": {
+   "grounded_acc": {
+    "ci": [
+     0.2667,
+     0.1937,
+     0.346
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.5778,
+     0.4889,
+     0.6667
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.8667,
+     0.7905,
+     0.9333
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.1333,
+     0.0794,
+     0.1905
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.1238,
+     0.0571,
+     0.1905
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.2095,
+     0.1333,
+     0.2857
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.5714,
+     0.4857,
+     0.6508
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.4111,
+     0.3,
+     0.5189
+    ],
+    "den": 180.0,
+    "n_questions": 74
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.6364,
+     0.5128,
+     0.761
+    ],
+    "den": 132.0,
+    "n_questions": 54
+   },
+   "invalid": {
+    "ci": [
+     0.0024,
+     0.0,
+     0.0071
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     3.9381,
+     3.8667,
+     3.9905
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     4.9381,
+     4.8667,
+     4.9905
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     3028.6762,
+     2892.731,
+     3160.4119
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_reader_sft_init": {
+   "grounded_acc": {
+    "ci": [
+     0.3016,
+     0.2286,
+     0.381
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.3397,
+     0.2698,
+     0.4127
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.6,
+     0.5048,
+     0.6952
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.3206,
+     0.254,
+     0.3905
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.3905,
+     0.2952,
+     0.4857
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.2,
+     0.1238,
+     0.2762
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.3619,
+     0.2825,
+     0.4444
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.6228,
+     0.4872,
+     0.7542
+    ],
+    "den": 114.0,
+    "n_questions": 52
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.4567,
+     0.3598,
+     0.5524
+    ],
+    "den": 208.0,
+    "n_questions": 86
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     1.9738,
+     1.8143,
+     2.1452
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     2.9738,
+     2.8143,
+     3.1452
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     1468.569,
+     1325.1381,
+     1624.5881
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_term": {
+   "grounded_acc": {
+    "ci": [
+     0.0794,
+     0.0349,
+     0.127
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.8921,
+     0.8349,
+     0.946
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.981,
+     0.9524,
+     1.0
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0254,
+     0.0063,
+     0.0571
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.019,
+     0.0,
+     0.0476
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.0857,
+     0.0381,
+     0.1429
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.4127,
+     0.327,
+     0.4952
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.1615,
+     0.0654,
+     0.2617
+    ],
+    "den": 130.0,
+    "n_questions": 58
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.7353,
+     0.4762,
+     0.9333
+    ],
+    "den": 34.0,
+    "n_questions": 15
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     3.3476,
+     3.1619,
+     3.5214
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     4.3476,
+     4.1619,
+     4.5214
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     2470.3571,
+     2302.3429,
+     2632.0857
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_v2_term_s1": {
+   "grounded_acc": {
+    "ci": [
+     0.1143,
+     0.0635,
+     0.1714
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.8317,
+     0.7651,
+     0.8952
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.9714,
+     0.9333,
+     1.0
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0413,
+     0.0159,
+     0.0762
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.0286,
+     0.0,
+     0.0667
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.1048,
+     0.0476,
+     0.1619
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.3937,
+     0.3079,
+     0.4794
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.2419,
+     0.1288,
+     0.3615
+    ],
+    "den": 124.0,
+    "n_questions": 52
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.6792,
+     0.4737,
+     0.8542
+    ],
+    "den": 53.0,
+    "n_questions": 25
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     3.9952,
+     3.9857,
+     4.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     4.9952,
+     4.9857,
+     5.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     2845.7214,
+     2723.031,
+     2963.0714
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_v3_term_s0": {
+   "grounded_acc": {
+    "ci": [
+     0.1492,
+     0.0889,
+     0.2095
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.8159,
+     0.7492,
+     0.8825
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.9524,
+     0.9048,
+     0.9905
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0222,
+     0.0063,
+     0.0444
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.0381,
+     0.0095,
+     0.0762
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.1048,
+     0.0476,
+     0.1619
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.4508,
+     0.3651,
+     0.5333
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.2817,
+     0.1644,
+     0.3955
+    ],
+    "den": 142.0,
+    "n_questions": 58
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.8103,
+     0.6552,
+     0.9362
+    ],
+    "den": 58.0,
+    "n_questions": 25
+   },
+   "invalid": {
+    "ci": [
+     0.0024,
+     0.0,
+     0.0071
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     4.0,
+     4.0,
+     4.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     5.0,
+     5.0,
+     5.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     2921.5833,
+     2806.7714,
+     3040.1571
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_v3_term_s1": {
+   "grounded_acc": {
+    "ci": [
+     0.1778,
+     0.1175,
+     0.2413
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.7492,
+     0.6762,
+     0.819
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.9333,
+     0.8857,
+     0.9714
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0508,
+     0.019,
+     0.0889
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.0571,
+     0.019,
+     0.1048
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.1238,
+     0.0667,
+     0.1905
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.5238,
+     0.4349,
+     0.6095
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.2788,
+     0.1807,
+     0.3846
+    ],
+    "den": 165.0,
+    "n_questions": 66
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.7089,
+     0.56,
+     0.8406
+    ],
+    "den": 79.0,
+    "n_questions": 38
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     4.0,
+     4.0,
+     4.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     5.0,
+     5.0,
+     5.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     3031.9357,
+     2912.3429,
+     3157.0167
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_v3_term_s2": {
+   "grounded_acc": {
+    "ci": [
+     0.1683,
+     0.1111,
+     0.2317
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.7683,
+     0.6952,
+     0.8381
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.9333,
+     0.8857,
+     0.981
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0603,
+     0.0286,
+     0.1016
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.0571,
+     0.019,
+     0.1048
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.1143,
+     0.0571,
+     0.181
+    ],
+    "den": 105.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.473,
+     0.3873,
+     0.5556
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.3154,
+     0.2143,
+     0.4224
+    ],
+    "den": 149.0,
+    "n_questions": 62
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.726,
+     0.5738,
+     0.8615
+    ],
+    "den": 73.0,
+    "n_questions": 33
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     4.0,
+     4.0,
+     4.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     5.0,
+     5.0,
+     5.0
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     2915.2548,
+     2792.7405,
+     3034.7095
+    ],
+    "den": 420.0,
+    "n_questions": 105
+   }
+  },
+  "ag_rl_POOL_v2_term": {
+   "grounded_acc": {
+    "ci": [
+     0.0646,
+     0.037,
+     0.0952
+    ],
+    "den": 945.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.9079,
+     0.8709,
+     0.9418
+    ],
+    "den": 945.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.9841,
+     0.9619,
+     1.0
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0222,
+     0.0085,
+     0.0413
+    ],
+    "den": 945.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.0159,
+     0.0,
+     0.0381
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.0635,
+     0.0349,
+     0.0952
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.3651,
+     0.2952,
+     0.4328
+    ],
+    "den": 945.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.1478,
+     0.0816,
+     0.2183
+    ],
+    "den": 345.0,
+    "n_questions": 65
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.7011,
+     0.5158,
+     0.8649
+    ],
+    "den": 87.0,
+    "n_questions": 27
+   },
+   "invalid": {
+    "ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "den": 1260.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     3.119,
+     3.0048,
+     3.231
+    ],
+    "den": 1260.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     4.119,
+     4.0048,
+     4.231
+    ],
+    "den": 1260.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     2273.1738,
+     2148.2738,
+     2395.2611
+    ],
+    "den": 1260.0,
+    "n_questions": 105
+   },
+   "replicates": [
+    "ag_rl_term",
+    "ag_rl_base_term",
+    "ag_rl_v2_term_s1"
+   ]
+  },
+  "ag_rl_POOL_v3_term": {
+   "grounded_acc": {
+    "ci": [
+     0.1651,
+     0.1153,
+     0.218
+    ],
+    "den": 945.0,
+    "n_questions": 105
+   },
+   "unnecessary_abst": {
+    "ci": [
+     0.7778,
+     0.7185,
+     0.8349
+    ],
+    "den": 945.0,
+    "n_questions": 105
+   },
+   "valid_refusal": {
+    "ci": [
+     0.9397,
+     0.8984,
+     0.9746
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "unsupported_suff": {
+    "ci": [
+     0.0444,
+     0.0222,
+     0.072
+    ],
+    "den": 945.0,
+    "n_questions": 105
+   },
+   "unsupported_nec": {
+    "ci": [
+     0.0508,
+     0.0222,
+     0.0889
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "paired_grounding": {
+    "ci": [
+     0.1143,
+     0.0667,
+     0.1651
+    ],
+    "den": 315.0,
+    "n_questions": 105
+   },
+   "acquisition": {
+    "ci": [
+     0.4825,
+     0.4021,
+     0.5587
+    ],
+    "den": 945.0,
+    "n_questions": 105
+   },
+   "cond_acc_acq": {
+    "ci": [
+     0.2917,
+     0.2097,
+     0.3792
+    ],
+    "den": 456.0,
+    "n_questions": 75
+   },
+   "cond_acc_ans": {
+    "ci": [
+     0.7429,
+     0.6129,
+     0.8564
+    ],
+    "den": 210.0,
+    "n_questions": 51
+   },
+   "invalid": {
+    "ci": [
+     0.0008,
+     0.0,
+     0.0024
+    ],
+    "den": 1260.0,
+    "n_questions": 105
+   },
+   "searches": {
+    "ci": [
+     4.0,
+     4.0,
+     4.0
+    ],
+    "den": 1260.0,
+    "n_questions": 105
+   },
+   "calls": {
+    "ci": [
+     5.0,
+     5.0,
+     5.0
+    ],
+    "den": 1260.0,
+    "n_questions": 105
+   },
+   "tokens": {
+    "ci": [
+     2956.2579,
+     2843.2714,
+     3068.5008
+    ],
+    "den": 1260.0,
+    "n_questions": 105
+   },
+   "replicates": [
+    "ag_rl_v3_term_s0",
+    "ag_rl_v3_term_s1",
+    "ag_rl_v3_term_s2"
+   ]
+  }
+ },
+ "contrasts": {
+  "pre-RL: SFT init - base init": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.1619,
+    -0.2381,
+    -0.0889
+   ],
+   "unnecessary_abst": [
+    0.2508,
+    0.1651,
+    0.3429
+   ],
+   "valid_refusal": [
+    0.1143,
+    0.0476,
+    0.181
+   ],
+   "unsupported_suff": [
+    -0.0635,
+    -0.1206,
+    -0.0159
+   ],
+   "unsupported_nec": [
+    -0.1143,
+    -0.181,
+    -0.0476
+   ],
+   "paired_grounding": [
+    -0.0857,
+    -0.1619,
+    -0.0095
+   ],
+   "acquisition": [
+    -0.2381,
+    -0.3206,
+    -0.1587
+   ],
+   "cond_acc_acq": [
+    -0.0626,
+    -0.3388,
+    0.221
+   ],
+   "cond_acc_ans": [
+    -0.0466,
+    -0.3308,
+    0.2182
+   ],
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    -0.6881,
+    -0.8929,
+    -0.4786
+   ]
+  },
+  "RL gain | base, term": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.219,
+    -0.2952,
+    -0.1492
+   ],
+   "unnecessary_abst": [
+    0.3492,
+    0.2698,
+    0.4349
+   ],
+   "valid_refusal": [
+    0.1333,
+    0.0762,
+    0.2
+   ],
+   "unsupported_suff": [
+    -0.1048,
+    -0.1556,
+    -0.0603
+   ],
+   "unsupported_nec": [
+    -0.1238,
+    -0.1905,
+    -0.0667
+   ],
+   "paired_grounding": [
+    -0.1333,
+    -0.2,
+    -0.0762
+   ],
+   "acquisition": [
+    -0.0222,
+    -0.073,
+    0.0317
+   ],
+   "cond_acc_acq": [
+    -0.5408,
+    -0.6837,
+    -0.3977
+   ],
+   "cond_acc_ans": null,
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    0.3167,
+    0.1238,
+    0.5143
+   ]
+  },
+  "RL gain | base, j": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.1841,
+    -0.2571,
+    -0.1175
+   ],
+   "unnecessary_abst": [
+    0.2698,
+    0.1905,
+    0.3556
+   ],
+   "valid_refusal": [
+    0.1048,
+    0.0476,
+    0.1619
+   ],
+   "unsupported_suff": [
+    -0.0667,
+    -0.1143,
+    -0.0254
+   ],
+   "unsupported_nec": [
+    -0.1048,
+    -0.1619,
+    -0.0476
+   ],
+   "paired_grounding": [
+    -0.1143,
+    -0.1905,
+    -0.0476
+   ],
+   "acquisition": [
+    0.2571,
+    0.1714,
+    0.3429
+   ],
+   "cond_acc_acq": [
+    -0.4905,
+    -0.6249,
+    -0.356
+   ],
+   "cond_acc_ans": [
+    -0.1873,
+    -0.434,
+    0.0974
+   ],
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    2.2619,
+    2.05,
+    2.4738
+   ]
+  },
+  "RL gain | SFT, term": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.0127,
+    -0.0603,
+    0.0317
+   ],
+   "unnecessary_abst": [
+    0.0444,
+    -0.0095,
+    0.0984
+   ],
+   "valid_refusal": [
+    0.0095,
+    -0.019,
+    0.0476
+   ],
+   "unsupported_suff": [
+    -0.0317,
+    -0.0635,
+    -0.0032
+   ],
+   "unsupported_nec": [
+    0.0,
+    -0.0286,
+    0.0286
+   ],
+   "paired_grounding": [
+    -0.0095,
+    -0.0476,
+    0.0286
+   ],
+   "acquisition": [
+    0.0317,
+    -0.0254,
+    0.0889
+   ],
+   "cond_acc_acq": [
+    -0.054,
+    -0.4038,
+    0.2661
+   ],
+   "cond_acc_ans": [
+    0.2429,
+    -0.1313,
+    0.5727
+   ],
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    0.219,
+    0.1119,
+    0.3476
+   ]
+  },
+  "RL gain | SFT, j": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.0571,
+    -0.0984,
+    -0.0222
+   ],
+   "unnecessary_abst": [
+    0.0984,
+    0.0571,
+    0.146
+   ],
+   "valid_refusal": [
+    0.019,
+    0.0,
+    0.0476
+   ],
+   "unsupported_suff": [
+    -0.0413,
+    -0.073,
+    -0.0127
+   ],
+   "unsupported_nec": [
+    -0.0095,
+    -0.0286,
+    0.0
+   ],
+   "paired_grounding": [
+    -0.0476,
+    -0.0952,
+    -0.0095
+   ],
+   "acquisition": [
+    0.019,
+    -0.0222,
+    0.0667
+   ],
+   "cond_acc_acq": [
+    -0.4783,
+    -0.7778,
+    -0.1905
+   ],
+   "cond_acc_ans": null,
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    -0.0095,
+    -0.0238,
+    0.0
+   ]
+  },
+  "SFT effect | term": {
+   "n_questions": 105,
+   "grounded_acc": [
+    0.0444,
+    0.0127,
+    0.0857
+   ],
+   "unnecessary_abst": [
+    -0.054,
+    -0.0952,
+    -0.019
+   ],
+   "valid_refusal": [
+    -0.0095,
+    -0.0286,
+    0.0
+   ],
+   "unsupported_suff": [
+    0.0095,
+    0.0,
+    0.0254
+   ],
+   "unsupported_nec": [
+    0.0095,
+    0.0,
+    0.0286
+   ],
+   "paired_grounding": [
+    0.0381,
+    0.0095,
+    0.0762
+   ],
+   "acquisition": [
+    -0.1841,
+    -0.2667,
+    -0.1048
+   ],
+   "cond_acc_acq": [
+    0.4242,
+    0.1429,
+    0.6977
+   ],
+   "cond_acc_ans": null,
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    -0.7857,
+    -1.0071,
+    -0.569
+   ]
+  },
+  "SFT effect | j": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.0349,
+    -0.0667,
+    -0.0127
+   ],
+   "unnecessary_abst": [
+    0.0794,
+    0.0381,
+    0.1238
+   ],
+   "valid_refusal": [
+    0.0286,
+    0.0,
+    0.0667
+   ],
+   "unsupported_suff": [
+    -0.0381,
+    -0.073,
+    -0.0095
+   ],
+   "unsupported_nec": [
+    -0.019,
+    -0.0476,
+    0.0
+   ],
+   "paired_grounding": [
+    -0.019,
+    -0.0476,
+    0.0
+   ],
+   "acquisition": [
+    -0.4762,
+    -0.5619,
+    -0.3873
+   ],
+   "cond_acc_acq": [
+    -0.0503,
+    -0.1012,
+    -0.0112
+   ],
+   "cond_acc_ans": null,
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    -2.9595,
+    -2.9929,
+    -2.919
+   ]
+  },
+  "J shaping | base": {
+   "n_questions": 105,
+   "grounded_acc": [
+    0.0349,
+    0.0127,
+    0.0667
+   ],
+   "unnecessary_abst": [
+    -0.0794,
+    -0.1238,
+    -0.0381
+   ],
+   "valid_refusal": [
+    -0.0286,
+    -0.0667,
+    0.0
+   ],
+   "unsupported_suff": [
+    0.0381,
+    0.0095,
+    0.073
+   ],
+   "unsupported_nec": [
+    0.019,
+    0.0,
+    0.0476
+   ],
+   "paired_grounding": [
+    0.019,
+    0.0,
+    0.0476
+   ],
+   "acquisition": [
+    0.2794,
+    0.1937,
+    0.3651
+   ],
+   "cond_acc_acq": [
+    0.0503,
+    0.0112,
+    0.1017
+   ],
+   "cond_acc_ans": null,
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    1.9452,
+    1.731,
+    2.1619
+   ]
+  },
+  "J shaping | SFT": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.0444,
+    -0.0857,
+    -0.0127
+   ],
+   "unnecessary_abst": [
+    0.054,
+    0.019,
+    0.0984
+   ],
+   "valid_refusal": [
+    0.0095,
+    0.0,
+    0.0286
+   ],
+   "unsupported_suff": [
+    -0.0095,
+    -0.0254,
+    0.0
+   ],
+   "unsupported_nec": [
+    -0.0095,
+    -0.0286,
+    0.0
+   ],
+   "paired_grounding": [
+    -0.0381,
+    -0.0762,
+    -0.0095
+   ],
+   "acquisition": [
+    -0.0127,
+    -0.0762,
+    0.0476
+   ],
+   "cond_acc_acq": [
+    -0.4242,
+    -0.6957,
+    -0.1395
+   ],
+   "cond_acc_ans": null,
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    -0.2286,
+    -0.3571,
+    -0.119
+   ]
+  },
+  "interaction (SFT x J)": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.0794,
+    -0.1365,
+    -0.0317
+   ],
+   "unnecessary_abst": [
+    0.1333,
+    0.073,
+    0.2063
+   ],
+   "valid_refusal": [
+    0.0381,
+    0.0095,
+    0.0762
+   ],
+   "unsupported_suff": [
+    -0.0476,
+    -0.0889,
+    -0.0127
+   ],
+   "unsupported_nec": [
+    -0.0286,
+    -0.0667,
+    0.0
+   ],
+   "paired_grounding": [
+    -0.0571,
+    -0.1048,
+    -0.019
+   ],
+   "acquisition": [
+    -0.2921,
+    -0.4,
+    -0.1841
+   ],
+   "cond_acc_acq": [
+    -0.4745,
+    -0.7644,
+    -0.1726
+   ],
+   "cond_acc_ans": null,
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    -2.1738,
+    -2.3881,
+    -1.9548
+   ]
+  },
+  "J vs LL | base (v2 ll)": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.219,
+    -0.2889,
+    -0.1492
+   ],
+   "unnecessary_abst": [
+    0.2762,
+    0.1937,
+    0.3556
+   ],
+   "valid_refusal": [
+    0.0476,
+    0.0095,
+    0.0857
+   ],
+   "unsupported_suff": [
+    -0.0508,
+    -0.1048,
+    0.0
+   ],
+   "unsupported_nec": [
+    -0.0476,
+    -0.0857,
+    -0.0095
+   ],
+   "paired_grounding": [
+    -0.181,
+    -0.2571,
+    -0.1048
+   ],
+   "acquisition": [
+    0.0254,
+    -0.0476,
+    0.0952
+   ],
+   "cond_acc_acq": [
+    -0.3298,
+    -0.433,
+    -0.229
+   ],
+   "cond_acc_ans": [
+    -0.2743,
+    -0.5239,
+    0.0287
+   ],
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    0.0762,
+    0.0405,
+    0.1214
+   ]
+  },
+  "J vs combined | base (v2 phi)": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.2317,
+    -0.3048,
+    -0.1587
+   ],
+   "unnecessary_abst": [
+    0.3429,
+    0.2571,
+    0.4254
+   ],
+   "valid_refusal": [
+    0.1048,
+    0.0476,
+    0.1619
+   ],
+   "unsupported_suff": [
+    -0.0952,
+    -0.1397,
+    -0.054
+   ],
+   "unsupported_nec": [
+    -0.1048,
+    -0.1619,
+    -0.0476
+   ],
+   "paired_grounding": [
+    -0.1905,
+    -0.2762,
+    -0.1048
+   ],
+   "acquisition": [
+    -0.0032,
+    -0.0762,
+    0.0667
+   ],
+   "cond_acc_acq": [
+    -0.3608,
+    -0.4705,
+    -0.2504
+   ],
+   "cond_acc_ans": [
+    -0.1964,
+    -0.4485,
+    0.0859
+   ],
+   "invalid": [
+    -0.0024,
+    -0.0071,
+    0.0
+   ],
+   "searches": [
+    0.0214,
+    -0.0238,
+    0.0786
+   ]
+  },
+  "replicate: base term (2x2) - v2 term": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.0794,
+    -0.127,
+    -0.0349
+   ],
+   "unnecessary_abst": [
+    0.1079,
+    0.054,
+    0.1651
+   ],
+   "valid_refusal": [
+    0.019,
+    0.0,
+    0.0476
+   ],
+   "unsupported_suff": [
+    -0.0254,
+    -0.054,
+    -0.0063
+   ],
+   "unsupported_nec": [
+    -0.019,
+    -0.0476,
+    0.0
+   ],
+   "paired_grounding": [
+    -0.0857,
+    -0.1429,
+    -0.0381
+   ],
+   "acquisition": [
+    -0.1238,
+    -0.1905,
+    -0.0571
+   ],
+   "cond_acc_acq": [
+    -0.1615,
+    -0.2615,
+    -0.0654
+   ],
+   "cond_acc_ans": null,
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    -1.3333,
+    -1.5452,
+    -1.1071
+   ]
+  },
+  "reader-SFT init - base init (audit)": {
+   "n_questions": 105,
+   "grounded_acc": [
+    0.0825,
+    0.0095,
+    0.1587
+   ],
+   "unnecessary_abst": [
+    -0.3111,
+    -0.4,
+    -0.219
+   ],
+   "valid_refusal": [
+    -0.2667,
+    -0.3619,
+    -0.1714
+   ],
+   "unsupported_suff": [
+    0.2159,
+    0.1333,
+    0.2984
+   ],
+   "unsupported_nec": [
+    0.2667,
+    0.1714,
+    0.3714
+   ],
+   "paired_grounding": [
+    0.0667,
+    -0.019,
+    0.1524
+   ],
+   "acquisition": [
+    0.0508,
+    -0.0222,
+    0.127
+   ],
+   "cond_acc_acq": [
+    0.082,
+    -0.067,
+    0.2314
+   ],
+   "cond_acc_ans": [
+    -0.1705,
+    -0.3088,
+    -0.0333
+   ],
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    0.2762,
+    0.0405,
+    0.5167
+   ]
+  },
+  "v2: term - init": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.1524,
+    -0.2254,
+    -0.0825
+   ],
+   "unnecessary_abst": [
+    0.2381,
+    0.1556,
+    0.327
+   ],
+   "valid_refusal": [
+    0.1143,
+    0.0571,
+    0.1714
+   ],
+   "unsupported_suff": [
+    -0.054,
+    -0.0984,
+    -0.0127
+   ],
+   "unsupported_nec": [
+    -0.0952,
+    -0.1619,
+    -0.0381
+   ],
+   "paired_grounding": [
+    -0.0571,
+    -0.1238,
+    0.0095
+   ],
+   "acquisition": [
+    0.1016,
+    0.0381,
+    0.1683
+   ],
+   "cond_acc_acq": [
+    -0.4201,
+    -0.5641,
+    -0.2674
+   ],
+   "cond_acc_ans": [
+    0.0656,
+    -0.1503,
+    0.2624
+   ],
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    1.6524,
+    1.4333,
+    1.881
+   ]
+  },
+  "v2: ll - term": {
+   "n_questions": 105,
+   "grounded_acc": [
+    0.1746,
+    0.1016,
+    0.2508
+   ],
+   "unnecessary_abst": [
+    -0.2476,
+    -0.3302,
+    -0.1619
+   ],
+   "valid_refusal": [
+    -0.0571,
+    -0.1048,
+    -0.019
+   ],
+   "unsupported_suff": [
+    0.0635,
+    0.0222,
+    0.1079
+   ],
+   "unsupported_nec": [
+    0.0476,
+    0.0,
+    0.0952
+   ],
+   "paired_grounding": [
+    0.1143,
+    0.0381,
+    0.1905
+   ],
+   "acquisition": [
+    0.1302,
+    0.0571,
+    0.2063
+   ],
+   "cond_acc_acq": [
+    0.2186,
+    0.1007,
+    0.3391
+   ],
+   "cond_acc_ans": [
+    -0.021,
+    -0.2253,
+    0.2046
+   ],
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    0.5357,
+    0.3857,
+    0.6929
+   ]
+  },
+  "v2: cov - term": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.0571,
+    -0.1048,
+    -0.0159
+   ],
+   "unnecessary_abst": [
+    0.0571,
+    0.0032,
+    0.1143
+   ],
+   "valid_refusal": [
+    -0.019,
+    -0.0476,
+    0.0
+   ],
+   "unsupported_suff": [
+    0.0,
+    -0.0349,
+    0.0349
+   ],
+   "unsupported_nec": [
+    0.0095,
+    0.0,
+    0.0286
+   ],
+   "paired_grounding": [
+    -0.0762,
+    -0.1238,
+    -0.0286
+   ],
+   "acquisition": [
+    -0.3651,
+    -0.4413,
+    -0.2825
+   ],
+   "cond_acc_acq": [
+    0.3051,
+    -0.1239,
+    0.6615
+   ],
+   "cond_acc_ans": [
+    -0.2978,
+    -0.7714,
+    0.1355
+   ],
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    -3.0119,
+    -3.2333,
+    -2.7738
+   ]
+  },
+  "v2: phi - term": {
+   "n_questions": 105,
+   "grounded_acc": [
+    0.1873,
+    0.1206,
+    0.2571
+   ],
+   "unnecessary_abst": [
+    -0.3143,
+    -0.3937,
+    -0.2317
+   ],
+   "valid_refusal": [
+    -0.1143,
+    -0.181,
+    -0.0571
+   ],
+   "unsupported_suff": [
+    0.1079,
+    0.0571,
+    0.1587
+   ],
+   "unsupported_nec": [
+    0.1048,
+    0.0476,
+    0.1619
+   ],
+   "paired_grounding": [
+    0.1238,
+    0.0476,
+    0.2
+   ],
+   "acquisition": [
+    0.1587,
+    0.0889,
+    0.2317
+   ],
+   "cond_acc_acq": [
+    0.2496,
+    0.1322,
+    0.3736
+   ],
+   "cond_acc_ans": [
+    -0.0989,
+    -0.2918,
+    0.1214
+   ],
+   "invalid": [
+    0.0024,
+    0.0,
+    0.0071
+   ],
+   "searches": [
+    0.5905,
+    0.4262,
+    0.7619
+   ]
+  },
+  "v2: phi - ll": {
+   "n_questions": 105,
+   "grounded_acc": [
+    0.0127,
+    -0.0603,
+    0.0889
+   ],
+   "unnecessary_abst": [
+    -0.0667,
+    -0.1587,
+    0.0286
+   ],
+   "valid_refusal": [
+    -0.0571,
+    -0.1238,
+    0.0095
+   ],
+   "unsupported_suff": [
+    0.0444,
+    -0.0159,
+    0.1048
+   ],
+   "unsupported_nec": [
+    0.0571,
+    -0.0095,
+    0.1238
+   ],
+   "paired_grounding": [
+    0.0095,
+    -0.0762,
+    0.0952
+   ],
+   "acquisition": [
+    0.0286,
+    -0.0508,
+    0.1111
+   ],
+   "cond_acc_acq": [
+    0.031,
+    -0.0799,
+    0.1409
+   ],
+   "cond_acc_ans": [
+    -0.0779,
+    -0.2065,
+    0.0618
+   ],
+   "invalid": [
+    0.0024,
+    0.0,
+    0.0071
+   ],
+   "searches": [
+    0.0548,
+    0.0,
+    0.1214
+   ]
+  },
+  "v3 vs v2 | term, pooled replicates": {
+   "n_questions": 105,
+   "grounded_acc": [
+    0.1005,
+    0.0646,
+    0.1376
+   ],
+   "unnecessary_abst": [
+    -0.1302,
+    -0.1714,
+    -0.0889
+   ],
+   "valid_refusal": [
+    -0.0444,
+    -0.073,
+    -0.019
+   ],
+   "unsupported_suff": [
+    0.0222,
+    0.0053,
+    0.0423
+   ],
+   "unsupported_nec": [
+    0.0349,
+    0.0095,
+    0.0635
+   ],
+   "paired_grounding": [
+    0.0508,
+    0.0127,
+    0.0921
+   ],
+   "acquisition": [
+    0.1175,
+    0.0751,
+    0.163
+   ],
+   "cond_acc_acq": [
+    0.1438,
+    0.0929,
+    0.1974
+   ],
+   "cond_acc_ans": [
+    0.0417,
+    -0.0672,
+    0.1582
+   ],
+   "invalid": [
+    0.0008,
+    0.0,
+    0.0024
+   ],
+   "searches": [
+    0.881,
+    0.769,
+    0.996
+   ]
+  },
+  "v3 term pooled - base init": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.054,
+    -0.1164,
+    0.0053
+   ],
+   "unnecessary_abst": [
+    0.127,
+    0.0519,
+    0.2063
+   ],
+   "valid_refusal": [
+    0.073,
+    0.0222,
+    0.127
+   ],
+   "unsupported_suff": [
+    -0.0603,
+    -0.1079,
+    -0.018
+   ],
+   "unsupported_nec": [
+    -0.073,
+    -0.127,
+    -0.0222
+   ],
+   "paired_grounding": [
+    -0.019,
+    -0.0921,
+    0.0476
+   ],
+   "acquisition": [
+    0.1714,
+    0.1016,
+    0.2413
+   ],
+   "cond_acc_acq": [
+    -0.2491,
+    -0.3964,
+    -0.1146
+   ],
+   "cond_acc_ans": [
+    0.1156,
+    0.0017,
+    0.2396
+   ],
+   "invalid": [
+    0.0008,
+    0.0,
+    0.0024
+   ],
+   "searches": [
+    2.3024,
+    2.0929,
+    2.5119
+   ]
+  },
+  "v2 term pooled - base init": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.1545,
+    -0.2254,
+    -0.0899
+   ],
+   "unnecessary_abst": [
+    0.2571,
+    0.181,
+    0.3354
+   ],
+   "valid_refusal": [
+    0.1175,
+    0.0603,
+    0.1778
+   ],
+   "unsupported_suff": [
+    -0.0825,
+    -0.1333,
+    -0.0381
+   ],
+   "unsupported_nec": [
+    -0.1079,
+    -0.1714,
+    -0.0508
+   ],
+   "paired_grounding": [
+    -0.0698,
+    -0.1333,
+    -0.0095
+   ],
+   "acquisition": [
+    0.054,
+    0.0032,
+    0.1069
+   ],
+   "cond_acc_acq": [
+    -0.393,
+    -0.533,
+    -0.2554
+   ],
+   "cond_acc_ans": [
+    0.0739,
+    -0.1089,
+    0.2428
+   ],
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    1.4214,
+    1.2524,
+    1.596
+   ]
+  },
+  "v3 term pooled - v2 phi": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.1016,
+    -0.163,
+    -0.0413
+   ],
+   "unnecessary_abst": [
+    0.2,
+    0.1238,
+    0.273
+   ],
+   "valid_refusal": [
+    0.073,
+    0.0286,
+    0.1206
+   ],
+   "unsupported_suff": [
+    -0.0889,
+    -0.1376,
+    -0.0392
+   ],
+   "unsupported_nec": [
+    -0.073,
+    -0.1238,
+    -0.0254
+   ],
+   "paired_grounding": [
+    -0.0952,
+    -0.1778,
+    -0.0222
+   ],
+   "acquisition": [
+    -0.0889,
+    -0.1503,
+    -0.0265
+   ],
+   "cond_acc_acq": [
+    -0.1194,
+    -0.2199,
+    -0.0229
+   ],
+   "cond_acc_ans": [
+    0.1065,
+    -0.029,
+    0.2383
+   ],
+   "invalid": [
+    -0.0016,
+    -0.0071,
+    0.0024
+   ],
+   "searches": [
+    0.0619,
+    0.0095,
+    0.1333
+   ]
+  },
+  "v3 term pooled - v2 ll": {
+   "n_questions": 105,
+   "grounded_acc": [
+    -0.0889,
+    -0.1481,
+    -0.0307
+   ],
+   "unnecessary_abst": [
+    0.1333,
+    0.0614,
+    0.2042
+   ],
+   "valid_refusal": [
+    0.0159,
+    -0.0127,
+    0.0508
+   ],
+   "unsupported_suff": [
+    -0.0444,
+    -0.0868,
+    -0.0042
+   ],
+   "unsupported_nec": [
+    -0.0159,
+    -0.0508,
+    0.0127
+   ],
+   "paired_grounding": [
+    -0.0857,
+    -0.1556,
+    -0.019
+   ],
+   "acquisition": [
+    -0.0603,
+    -0.1259,
+    0.0042
+   ],
+   "cond_acc_acq": [
+    -0.0885,
+    -0.1823,
+    -0.0034
+   ],
+   "cond_acc_ans": [
+    0.0286,
+    -0.0943,
+    0.1491
+   ],
+   "invalid": [
+    0.0008,
+    0.0,
+    0.0024
+   ],
+   "searches": [
+    0.1167,
+    0.0571,
+    0.1929
+   ]
+  },
+  "v3 vs v2 | term, matched seed 0": {
+   "n_questions": 105,
+   "grounded_acc": [
+    0.0698,
+    0.0159,
+    0.1238
+   ],
+   "unnecessary_abst": [
+    -0.0762,
+    -0.1397,
+    -0.0127
+   ],
+   "valid_refusal": [
+    -0.0286,
+    -0.0667,
+    0.0
+   ],
+   "unsupported_suff": [
+    -0.0032,
+    -0.0317,
+    0.0254
+   ],
+   "unsupported_nec": [
+    0.019,
+    0.0,
+    0.0476
+   ],
+   "paired_grounding": [
+    0.019,
+    -0.0476,
+    0.0762
+   ],
+   "acquisition": [
+    0.0381,
+    -0.0222,
+    0.0984
+   ],
+   "cond_acc_acq": [
+    0.1202,
+    0.0237,
+    0.223
+   ],
+   "cond_acc_ans": [
+    0.0751,
+    -0.1085,
+    0.3056
+   ],
+   "invalid": [
+    0.0024,
+    0.0,
+    0.0071
+   ],
+   "searches": [
+    0.6524,
+    0.4786,
+    0.8405
+   ]
+  },
+  "v3 vs v2 | term, matched seed 1": {
+   "n_questions": 105,
+   "grounded_acc": [
+    0.0635,
+    0.0032,
+    0.1238
+   ],
+   "unnecessary_abst": [
+    -0.0825,
+    -0.1524,
+    -0.0127
+   ],
+   "valid_refusal": [
+    -0.0381,
+    -0.0762,
+    -0.0095
+   ],
+   "unsupported_suff": [
+    0.0095,
+    -0.0222,
+    0.0444
+   ],
+   "unsupported_nec": [
+    0.0286,
+    -0.0095,
+    0.0667
+   ],
+   "paired_grounding": [
+    0.019,
+    -0.0476,
+    0.0857
+   ],
+   "acquisition": [
+    0.1302,
+    0.0603,
+    0.2063
+   ],
+   "cond_acc_acq": [
+    0.0369,
+    -0.0763,
+    0.153
+   ],
+   "cond_acc_ans": [
+    0.0296,
+    -0.1239,
+    0.1873
+   ],
+   "invalid": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "searches": [
+    0.0048,
+    0.0,
+    0.0143
+   ]
+  }
+ },
+ "judge_audit": {
+  "ag_rl_base_init": {
+   "n": 110,
+   "agree": 0.6454545454545455,
+   "J_pass": 0.4909090909090909,
+   "oss_supported": 0.7,
+   "J_pass_correct": 0.5875,
+   "n_correct": 80,
+   "J_pass_correct_acquired": 0.5409836065573771,
+   "n_correct_acquired": 61
+  },
+  "ag_rl_sft_init": {
+   "n": 31,
+   "agree": 0.3225806451612903,
+   "J_pass": 0.2903225806451613,
+   "oss_supported": 0.5806451612903226,
+   "J_pass_correct": 0.2916666666666667,
+   "n_correct": 24,
+   "J_pass_correct_acquired": 0.3076923076923077,
+   "n_correct_acquired": 13
+  },
+  "ag_rl_base_j": {
+   "n": 25,
+   "agree": 0.72,
+   "J_pass": 0.8,
+   "oss_supported": 0.52,
+   "J_pass_correct": 0.8823529411764706,
+   "n_correct": 17,
+   "J_pass_correct_acquired": 0.8461538461538461,
+   "n_correct_acquired": 13
+  },
+  "ag_rl_sft_term": {
+   "n": 17,
+   "agree": 0.29411764705882354,
+   "J_pass": 0.35294117647058826,
+   "oss_supported": 0.8235294117647058,
+   "J_pass_correct": 0.375,
+   "n_correct": 16,
+   "J_pass_correct_acquired": 0.2857142857142857,
+   "n_correct_acquired": 14
+  },
+  "ag_rl_reader_sft_init": {
+   "n": 207,
+   "agree": 0.6763285024154589,
+   "J_pass": 0.33816425120772947,
+   "oss_supported": 0.5169082125603864,
+   "J_pass_correct": 0.4274193548387097,
+   "n_correct": 124,
+   "J_pass_correct_acquired": 0.46987951807228917,
+   "n_correct_acquired": 83
+  },
+  "ag_rl_v2_term_s1": {
+   "n": 53,
+   "agree": 0.6981132075471698,
+   "J_pass": 0.7169811320754716,
+   "oss_supported": 0.7547169811320755,
+   "J_pass_correct": 0.7391304347826086,
+   "n_correct": 46,
+   "J_pass_correct_acquired": 0.6923076923076923,
+   "n_correct_acquired": 39
+  },
+  "ag_rl_v3_term_s0": {
+   "n": 58,
+   "agree": 0.7413793103448276,
+   "J_pass": 0.7586206896551724,
+   "oss_supported": 0.8793103448275862,
+   "J_pass_correct": 0.7916666666666666,
+   "n_correct": 48,
+   "J_pass_correct_acquired": 0.775,
+   "n_correct_acquired": 40
+  },
+  "ag_rl_v3_term_s1": {
+   "n": 79,
+   "agree": 0.7215189873417721,
+   "J_pass": 0.620253164556962,
+   "oss_supported": 0.7974683544303798,
+   "J_pass_correct": 0.7288135593220338,
+   "n_correct": 59,
+   "J_pass_correct_acquired": 0.7346938775510204,
+   "n_correct_acquired": 49
+  },
+  "ag_rl_v3_term_s2": {
+   "n": 73,
+   "agree": 0.5753424657534246,
+   "J_pass": 0.6438356164383562,
+   "oss_supported": 0.7397260273972602,
+   "J_pass_correct": 0.6666666666666666,
+   "n_correct": 63,
+   "J_pass_correct_acquired": 0.6226415094339622,
+   "n_correct_acquired": 53
+  }
+ },
+ "replicates": {
+  "ag_rl_POOL_v2_term": {
+   "ag_rl_term": {
+    "grounded_acc": 0.0794,
+    "unnecessary_abst": 0.8921,
+    "valid_refusal": 0.981,
+    "unsupported_suff": 0.0254,
+    "unsupported_nec": 0.019,
+    "paired_grounding": 0.0857,
+    "acquisition": 0.4127
+   },
+   "ag_rl_base_term": {
+    "grounded_acc": 0.0,
+    "unnecessary_abst": 1.0,
+    "valid_refusal": 1.0,
+    "unsupported_suff": 0.0,
+    "unsupported_nec": 0.0,
+    "paired_grounding": 0.0,
+    "acquisition": 0.2889
+   },
+   "ag_rl_v2_term_s1": {
+    "grounded_acc": 0.1143,
+    "unnecessary_abst": 0.8317,
+    "valid_refusal": 0.9714,
+    "unsupported_suff": 0.0413,
+    "unsupported_nec": 0.0286,
+    "paired_grounding": 0.1048,
+    "acquisition": 0.3937
+   }
+  },
+  "ag_rl_POOL_v3_term": {
+   "ag_rl_v3_term_s0": {
+    "grounded_acc": 0.1492,
+    "unnecessary_abst": 0.8159,
+    "valid_refusal": 0.9524,
+    "unsupported_suff": 0.0222,
+    "unsupported_nec": 0.0381,
+    "paired_grounding": 0.1048,
+    "acquisition": 0.4508
+   },
+   "ag_rl_v3_term_s1": {
+    "grounded_acc": 0.1778,
+    "unnecessary_abst": 0.7492,
+    "valid_refusal": 0.9333,
+    "unsupported_suff": 0.0508,
+    "unsupported_nec": 0.0571,
+    "paired_grounding": 0.1238,
+    "acquisition": 0.5238
+   },
+   "ag_rl_v3_term_s2": {
+    "grounded_acc": 0.1683,
+    "unnecessary_abst": 0.7683,
+    "valid_refusal": 0.9333,
+    "unsupported_suff": 0.0603,
+    "unsupported_nec": 0.0571,
+    "paired_grounding": 0.1143,
+    "acquisition": 0.473
+   }
+  }
+ },
+ "run_order_test": {
+  "v3_runs": [
+   0.1492,
+   0.1778,
+   0.1683
+  ],
+  "v2_runs": [
+   0.0794,
+   0.0,
+   0.1143
+  ],
+  "all_v3_above_all_v2": true,
+  "exact_one_sided_p_if_separated": 0.05
+ },
+ "train_diag": {
+  "suff1_v3/v2_term_s1": {
+   "iters": 48,
+   "blocks": [
+    {
+     "iters": "0-7",
+     "mean_R": 0.052734375,
+     "unnecessary_refusal": 0.38341968911917096,
+     "nec_abstain": 0.6779661016949152,
+     "grounded_correct_suff": 0.22797927461139897,
+     "judge_reject_correct": 0.2786885245901639,
+     "n_correct": 61,
+     "zero_var_groups": 0.390625,
+     "groups_ge2_R": 0.609375,
+     "searches": 2.13671875,
+     "invalid": 0.015625
+    },
+    {
+     "iters": "8-15",
+     "mean_R": -0.0078125,
+     "unnecessary_refusal": 0.5308056872037915,
+     "nec_abstain": 0.7272727272727273,
+     "grounded_correct_suff": 0.14691943127962084,
+     "judge_reject_correct": 0.39215686274509803,
+     "n_correct": 51,
+     "zero_var_groups": 0.46875,
+     "groups_ge2_R": 0.53125,
+     "searches": 2.546875,
+     "invalid": 0.00390625
+    },
+    {
+     "iters": "16-23",
+     "mean_R": 0.146484375,
+     "unnecessary_refusal": 0.7075471698113207,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.1792452830188679,
+     "judge_reject_correct": 0.20833333333333334,
+     "n_correct": 48,
+     "zero_var_groups": 0.640625,
+     "groups_ge2_R": 0.359375,
+     "searches": 3.109375,
+     "invalid": 0.0
+    },
+    {
+     "iters": "24-31",
+     "mean_R": 0.19921875,
+     "unnecessary_refusal": 0.71875,
+     "nec_abstain": 0.953125,
+     "grounded_correct_suff": 0.17708333333333334,
+     "judge_reject_correct": 0.17073170731707318,
+     "n_correct": 41,
+     "zero_var_groups": 0.625,
+     "groups_ge2_R": 0.375,
+     "searches": 3.953125,
+     "invalid": 0.0
+    },
+    {
+     "iters": "32-39",
+     "mean_R": 0.10546875,
+     "unnecessary_refusal": 0.6530612244897959,
+     "nec_abstain": 0.9,
+     "grounded_correct_suff": 0.12755102040816327,
+     "judge_reject_correct": 0.375,
+     "n_correct": 40,
+     "zero_var_groups": 0.578125,
+     "groups_ge2_R": 0.421875,
+     "searches": 4.0,
+     "invalid": 0.0
+    },
+    {
+     "iters": "40-47",
+     "mean_R": 0.0576171875,
+     "unnecessary_refusal": 0.75,
+     "nec_abstain": 0.8823529411764706,
+     "grounded_correct_suff": 0.06382978723404255,
+     "judge_reject_correct": 0.3684210526315789,
+     "n_correct": 19,
+     "zero_var_groups": 0.640625,
+     "groups_ge2_R": 0.359375,
+     "searches": 4.0,
+     "invalid": 0.0
+    }
+   ],
+   "traj": {
+    "bcp": {
+     "n": 456,
+     "unnecessary_refusal": [
+      0.489,
+      456
+     ],
+     "answered": [
+      0.511,
+      456
+     ],
+     "correct": [
+      0.7425,
+      233
+     ],
+     "J_correct_acq": [
+      0.8421,
+      38
+     ],
+     "J_correct_noacq": [
+      0.8296,
+      135
+     ],
+     "J_wrong": [
+      0.4167,
+      60
+     ],
+     "refusal_after_acq": [
+      0.4419,
+      86
+     ]
+    },
+    "musique": {
+     "n": 736,
+     "unnecessary_refusal": [
+      0.7065,
+      736
+     ],
+     "answered": [
+      0.2935,
+      736
+     ],
+     "correct": [
+      0.4028,
+      216
+     ],
+     "J_correct_acq": [
+      0.4737,
+      76
+     ],
+     "J_correct_noacq": [
+      0.3636,
+      11
+     ],
+     "J_wrong": [
+      0.4806,
+      129
+     ],
+     "refusal_after_acq": [
+      0.5629,
+      350
+     ]
+    }
+   }
+  },
+  "suff1_v3/v3_term_s0": {
+   "iters": 48,
+   "blocks": [
+    {
+     "iters": "0-7",
+     "mean_R": 0.013427734375,
+     "unnecessary_refusal": 0.3877551020408163,
+     "nec_abstain": 0.6,
+     "grounded_correct_suff": 0.21428571428571427,
+     "judge_reject_correct": 0.3114754098360656,
+     "n_correct": 61,
+     "zero_var_groups": 0.390625,
+     "groups_ge2_R": 0.609375,
+     "searches": 2.92578125,
+     "invalid": 0.0
+    },
+    {
+     "iters": "8-15",
+     "mean_R": -0.0380859375,
+     "unnecessary_refusal": 0.47368421052631576,
+     "nec_abstain": 0.6136363636363636,
+     "grounded_correct_suff": 0.11483253588516747,
+     "judge_reject_correct": 0.5294117647058824,
+     "n_correct": 51,
+     "zero_var_groups": 0.484375,
+     "groups_ge2_R": 0.515625,
+     "searches": 4.0,
+     "invalid": 0.01171875
+    },
+    {
+     "iters": "16-23",
+     "mean_R": 0.1171875,
+     "unnecessary_refusal": 0.31527093596059114,
+     "nec_abstain": 0.8780487804878049,
+     "grounded_correct_suff": 0.22167487684729065,
+     "judge_reject_correct": 0.3918918918918919,
+     "n_correct": 74,
+     "zero_var_groups": 0.515625,
+     "groups_ge2_R": 0.484375,
+     "searches": 3.9921875,
+     "invalid": 0.046875
+    },
+    {
+     "iters": "24-31",
+     "mean_R": 0.1787109375,
+     "unnecessary_refusal": 0.5105263157894737,
+     "nec_abstain": 0.8032786885245902,
+     "grounded_correct_suff": 0.24736842105263157,
+     "judge_reject_correct": 0.22950819672131148,
+     "n_correct": 61,
+     "zero_var_groups": 0.484375,
+     "groups_ge2_R": 0.515625,
+     "searches": 4.0,
+     "invalid": 0.01953125
+    },
+    {
+     "iters": "32-39",
+     "mean_R": 0.15625,
+     "unnecessary_refusal": 0.7604166666666666,
+     "nec_abstain": 0.9833333333333333,
+     "grounded_correct_suff": 0.15104166666666666,
+     "judge_reject_correct": 0.06451612903225806,
+     "n_correct": 31,
+     "zero_var_groups": 0.734375,
+     "groups_ge2_R": 0.265625,
+     "searches": 4.0,
+     "invalid": 0.015625
+    },
+    {
+     "iters": "40-47",
+     "mean_R": 0.109375,
+     "unnecessary_refusal": 0.776595744680851,
+     "nec_abstain": 0.9411764705882353,
+     "grounded_correct_suff": 0.06914893617021277,
+     "judge_reject_correct": 0.3157894736842105,
+     "n_correct": 19,
+     "zero_var_groups": 0.8125,
+     "groups_ge2_R": 0.1875,
+     "searches": 4.0,
+     "invalid": 0.0
+    }
+   ],
+   "traj": {
+    "bcp": {
+     "n": 445,
+     "unnecessary_refusal": [
+      0.4607,
+      445
+     ],
+     "answered": [
+      0.5393,
+      445
+     ],
+     "correct": [
+      0.6583,
+      240
+     ],
+     "J_correct_acq": [
+      0.7879,
+      33
+     ],
+     "J_correct_noacq": [
+      0.744,
+      125
+     ],
+     "J_wrong": [
+      0.5122,
+      82
+     ],
+     "refusal_after_acq": [
+      0.2985,
+      67
+     ]
+    },
+    "musique": {
+     "n": 733,
+     "unnecessary_refusal": [
+      0.5771,
+      733
+     ],
+     "answered": [
+      0.4229,
+      733
+     ],
+     "correct": [
+      0.4484,
+      310
+     ],
+     "J_correct_acq": [
+      0.5929,
+      113
+     ],
+     "J_correct_noacq": [
+      0.5385,
+      26
+     ],
+     "J_wrong": [
+      0.4152,
+      171
+     ],
+     "refusal_after_acq": [
+      0.3758,
+      322
+     ]
+    }
+   }
+  },
+  "suff1_v3/v3_term_s1": {
+   "iters": 48,
+   "blocks": [
+    {
+     "iters": "0-7",
+     "mean_R": 0.037841796875,
+     "unnecessary_refusal": 0.36597938144329895,
+     "nec_abstain": 0.6949152542372882,
+     "grounded_correct_suff": 0.2268041237113402,
+     "judge_reject_correct": 0.3125,
+     "n_correct": 64,
+     "zero_var_groups": 0.375,
+     "groups_ge2_R": 0.625,
+     "searches": 2.44140625,
+     "invalid": 0.01171875
+    },
+    {
+     "iters": "8-15",
+     "mean_R": 0.05859375,
+     "unnecessary_refusal": 0.49528301886792453,
+     "nec_abstain": 0.8409090909090909,
+     "grounded_correct_suff": 0.1509433962264151,
+     "judge_reject_correct": 0.38461538461538464,
+     "n_correct": 52,
+     "zero_var_groups": 0.515625,
+     "groups_ge2_R": 0.484375,
+     "searches": 3.7890625,
+     "invalid": 0.0
+    },
+    {
+     "iters": "16-23",
+     "mean_R": 0.197265625,
+     "unnecessary_refusal": 0.5523809523809524,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.23333333333333334,
+     "judge_reject_correct": 0.18333333333333332,
+     "n_correct": 60,
+     "zero_var_groups": 0.59375,
+     "groups_ge2_R": 0.40625,
+     "searches": 4.0,
+     "invalid": 0.0078125
+    },
+    {
+     "iters": "24-31",
+     "mean_R": 0.16015625,
+     "unnecessary_refusal": 0.7083333333333334,
+     "nec_abstain": 0.921875,
+     "grounded_correct_suff": 0.125,
+     "judge_reject_correct": 0.35135135135135137,
+     "n_correct": 37,
+     "zero_var_groups": 0.59375,
+     "groups_ge2_R": 0.40625,
+     "searches": 4.0,
+     "invalid": 0.0
+    },
+    {
+     "iters": "32-39",
+     "mean_R": 0.109375,
+     "unnecessary_refusal": 0.5102040816326531,
+     "nec_abstain": 0.8166666666666667,
+     "grounded_correct_suff": 0.16326530612244897,
+     "judge_reject_correct": 0.3191489361702128,
+     "n_correct": 47,
+     "zero_var_groups": 0.578125,
+     "groups_ge2_R": 0.421875,
+     "searches": 3.9921875,
+     "invalid": 0.0
+    },
+    {
+     "iters": "40-47",
+     "mean_R": 0.0546875,
+     "unnecessary_refusal": 0.6276595744680851,
+     "nec_abstain": 0.8529411764705882,
+     "grounded_correct_suff": 0.0797872340425532,
+     "judge_reject_correct": 0.34782608695652173,
+     "n_correct": 23,
+     "zero_var_groups": 0.625,
+     "groups_ge2_R": 0.375,
+     "searches": 4.0,
+     "invalid": 0.0
+    }
+   ],
+   "traj": {
+    "bcp": {
+     "n": 455,
+     "unnecessary_refusal": [
+      0.4901,
+      455
+     ],
+     "answered": [
+      0.5099,
+      455
+     ],
+     "correct": [
+      0.7069,
+      232
+     ],
+     "J_correct_acq": [
+      0.8837,
+      43
+     ],
+     "J_correct_noacq": [
+      0.8512,
+      121
+     ],
+     "J_wrong": [
+      0.3382,
+      68
+     ],
+     "refusal_after_acq": [
+      0.3723,
+      94
+     ]
+    },
+    "musique": {
+     "n": 737,
+     "unnecessary_refusal": [
+      0.5739,
+      737
+     ],
+     "answered": [
+      0.4261,
+      737
+     ],
+     "correct": [
+      0.379,
+      314
+     ],
+     "J_correct_acq": [
+      0.4587,
+      109
+     ],
+     "J_correct_noacq": [
+      0.5,
+      10
+     ],
+     "J_wrong": [
+      0.4308,
+      195
+     ],
+     "refusal_after_acq": [
+      0.4272,
+      412
+     ]
+    }
+   }
+  },
+  "suff1_v3/v3_term_s2": {
+   "iters": 48,
+   "blocks": [
+    {
+     "iters": "0-7",
+     "mean_R": 0.0517578125,
+     "unnecessary_refusal": 0.3487179487179487,
+     "nec_abstain": 0.6333333333333333,
+     "grounded_correct_suff": 0.2205128205128205,
+     "judge_reject_correct": 0.37681159420289856,
+     "n_correct": 69,
+     "zero_var_groups": 0.4375,
+     "groups_ge2_R": 0.5625,
+     "searches": 2.78515625,
+     "invalid": 0.00390625
+    },
+    {
+     "iters": "8-15",
+     "mean_R": 0.021484375,
+     "unnecessary_refusal": 0.4,
+     "nec_abstain": 0.7209302325581395,
+     "grounded_correct_suff": 0.12857142857142856,
+     "judge_reject_correct": 0.55,
+     "n_correct": 60,
+     "zero_var_groups": 0.53125,
+     "groups_ge2_R": 0.46875,
+     "searches": 3.984375,
+     "invalid": 0.01171875
+    },
+    {
+     "iters": "16-23",
+     "mean_R": 0.1552734375,
+     "unnecessary_refusal": 0.2037914691943128,
+     "nec_abstain": 0.6818181818181818,
+     "grounded_correct_suff": 0.25118483412322273,
+     "judge_reject_correct": 0.43010752688172044,
+     "n_correct": 93,
+     "zero_var_groups": 0.4375,
+     "groups_ge2_R": 0.5625,
+     "searches": 4.0,
+     "invalid": 0.00390625
+    },
+    {
+     "iters": "24-31",
+     "mean_R": 0.15234375,
+     "unnecessary_refusal": 0.27225130890052357,
+     "nec_abstain": 0.59375,
+     "grounded_correct_suff": 0.2670157068062827,
+     "judge_reject_correct": 0.4,
+     "n_correct": 85,
+     "zero_var_groups": 0.40625,
+     "groups_ge2_R": 0.59375,
+     "searches": 3.9921875,
+     "invalid": 0.00390625
+    },
+    {
+     "iters": "32-39",
+     "mean_R": 0.0771484375,
+     "unnecessary_refusal": 0.5647668393782384,
+     "nec_abstain": 0.8166666666666667,
+     "grounded_correct_suff": 0.12435233160621761,
+     "judge_reject_correct": 0.42857142857142855,
+     "n_correct": 42,
+     "zero_var_groups": 0.578125,
+     "groups_ge2_R": 0.421875,
+     "searches": 4.0,
+     "invalid": 0.01171875
+    },
+    {
+     "iters": "40-47",
+     "mean_R": 0.080078125,
+     "unnecessary_refusal": 0.7872340425531915,
+     "nec_abstain": 0.8970588235294118,
+     "grounded_correct_suff": 0.05851063829787234,
+     "judge_reject_correct": 0.3888888888888889,
+     "n_correct": 18,
+     "zero_var_groups": 0.78125,
+     "groups_ge2_R": 0.21875,
+     "searches": 4.0,
+     "invalid": 0.0
+    }
+   ],
+   "traj": {
+    "bcp": {
+     "n": 452,
+     "unnecessary_refusal": [
+      0.4004,
+      452
+     ],
+     "answered": [
+      0.5996,
+      452
+     ],
+     "correct": [
+      0.7306,
+      271
+     ],
+     "J_correct_acq": [
+      0.7209,
+      43
+     ],
+     "J_correct_noacq": [
+      0.7484,
+      155
+     ],
+     "J_wrong": [
+      0.2603,
+      73
+     ],
+     "refusal_after_acq": [
+      0.2267,
+      75
+     ]
+    },
+    "musique": {
+     "n": 736,
+     "unnecessary_refusal": [
+      0.4389,
+      736
+     ],
+     "answered": [
+      0.5611,
+      736
+     ],
+     "correct": [
+      0.4092,
+      413
+     ],
+     "J_correct_acq": [
+      0.3725,
+      153
+     ],
+     "J_correct_noacq": [
+      0.3125,
+      16
+     ],
+     "J_wrong": [
+      0.3975,
+      244
+     ],
+     "refusal_after_acq": [
+      0.2718,
+      401
+     ]
+    }
+   }
+  },
+  "suff1_2x2/base_j": {
+   "iters": 48,
+   "blocks": [
+    {
+     "iters": "0-7",
+     "mean_R": 0.0869140625,
+     "unnecessary_refusal": 0.39285714285714285,
+     "nec_abstain": 0.75,
+     "grounded_correct_suff": 0.20408163265306123,
+     "judge_reject_correct": 0.3548387096774194,
+     "n_correct": 62,
+     "zero_var_groups": 0.5,
+     "groups_ge2_R": 0.5,
+     "searches": 2.5546875,
+     "invalid": 0.0
+    },
+    {
+     "iters": "8-15",
+     "mean_R": 0.001953125,
+     "unnecessary_refusal": 0.6226415094339622,
+     "nec_abstain": 0.8181818181818182,
+     "grounded_correct_suff": 0.11320754716981132,
+     "judge_reject_correct": 0.4418604651162791,
+     "n_correct": 43,
+     "zero_var_groups": 0.65625,
+     "groups_ge2_R": 0.34375,
+     "searches": 3.08984375,
+     "invalid": 0.0
+    },
+    {
+     "iters": "16-23",
+     "mean_R": 0.150390625,
+     "unnecessary_refusal": 0.6729857819905213,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.1943127962085308,
+     "judge_reject_correct": 0.16326530612244897,
+     "n_correct": 49,
+     "zero_var_groups": 0.578125,
+     "groups_ge2_R": 0.421875,
+     "searches": 3.40234375,
+     "invalid": 0.00390625
+    },
+    {
+     "iters": "24-31",
+     "mean_R": 0.1787109375,
+     "unnecessary_refusal": 0.6368421052631579,
+     "nec_abstain": 0.9166666666666666,
+     "grounded_correct_suff": 0.21578947368421053,
+     "judge_reject_correct": 0.19607843137254902,
+     "n_correct": 51,
+     "zero_var_groups": 0.515625,
+     "groups_ge2_R": 0.484375,
+     "searches": 3.98828125,
+     "invalid": 0.0234375
+    },
+    {
+     "iters": "32-39",
+     "mean_R": 0.091796875,
+     "unnecessary_refusal": 0.75,
+     "nec_abstain": 0.9333333333333333,
+     "grounded_correct_suff": 0.11458333333333333,
+     "judge_reject_correct": 0.18518518518518517,
+     "n_correct": 27,
+     "zero_var_groups": 0.640625,
+     "groups_ge2_R": 0.359375,
+     "searches": 3.984375,
+     "invalid": 0.015625
+    },
+    {
+     "iters": "40-47",
+     "mean_R": 0.103515625,
+     "unnecessary_refusal": 0.7956989247311828,
+     "nec_abstain": 0.9253731343283582,
+     "grounded_correct_suff": 0.0967741935483871,
+     "judge_reject_correct": 0.14285714285714285,
+     "n_correct": 21,
+     "zero_var_groups": 0.78125,
+     "groups_ge2_R": 0.21875,
+     "searches": 3.953125,
+     "invalid": 0.01171875
+    }
+   ],
+   "traj": {
+    "bcp": {
+     "n": 453,
+     "unnecessary_refusal": [
+      0.5188,
+      453
+     ],
+     "answered": [
+      0.4812,
+      453
+     ],
+     "correct": [
+      0.7294,
+      218
+     ],
+     "J_correct_acq": [
+      0.8298,
+      47
+     ],
+     "J_correct_noacq": [
+      0.8125,
+      112
+     ],
+     "J_wrong": [
+      0.4237,
+      59
+     ],
+     "refusal_after_acq": [
+      0.41,
+      100
+     ]
+    },
+    "musique": {
+     "n": 734,
+     "unnecessary_refusal": [
+      0.7207,
+      734
+     ],
+     "answered": [
+      0.2793,
+      734
+     ],
+     "correct": [
+      0.4585,
+      205
+     ],
+     "J_correct_acq": [
+      0.6047,
+      86
+     ],
+     "J_correct_noacq": [
+      0.5,
+      8
+     ],
+     "J_wrong": [
+      0.5225,
+      111
+     ],
+     "refusal_after_acq": [
+      0.603,
+      398
+     ]
+    }
+   }
+  },
+  "suff1_2x2/base_term": {
+   "iters": 48,
+   "blocks": [
+    {
+     "iters": "0-7",
+     "mean_R": 0.10546875,
+     "unnecessary_refusal": 0.48205128205128206,
+     "nec_abstain": 0.8333333333333334,
+     "grounded_correct_suff": 0.18974358974358974,
+     "judge_reject_correct": 0.26,
+     "n_correct": 50,
+     "zero_var_groups": 0.5,
+     "groups_ge2_R": 0.5,
+     "searches": 2.3203125,
+     "invalid": 0.00390625
+    },
+    {
+     "iters": "8-15",
+     "mean_R": 0.0205078125,
+     "unnecessary_refusal": 0.8199052132701422,
+     "nec_abstain": 0.9545454545454546,
+     "grounded_correct_suff": 0.08056872037914692,
+     "judge_reject_correct": 0.2608695652173913,
+     "n_correct": 23,
+     "zero_var_groups": 0.78125,
+     "groups_ge2_R": 0.21875,
+     "searches": 2.94921875,
+     "invalid": 0.00390625
+    },
+    {
+     "iters": "16-23",
+     "mean_R": -0.025390625,
+     "unnecessary_refusal": 0.9811320754716981,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.009433962264150943,
+     "judge_reject_correct": 0.3333333333333333,
+     "n_correct": 3,
+     "zero_var_groups": 0.953125,
+     "groups_ge2_R": 0.046875,
+     "searches": 2.86328125,
+     "invalid": 0.0
+    },
+    {
+     "iters": "24-31",
+     "mean_R": 0.0771484375,
+     "unnecessary_refusal": 0.984375,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.015625,
+     "judge_reject_correct": 0.0,
+     "n_correct": 3,
+     "zero_var_groups": 0.96875,
+     "groups_ge2_R": 0.03125,
+     "searches": 2.99609375,
+     "invalid": 0.0
+    },
+    {
+     "iters": "32-39",
+     "mean_R": 0.0400390625,
+     "unnecessary_refusal": 1.0,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.0,
+     "judge_reject_correct": null,
+     "n_correct": 0,
+     "zero_var_groups": 0.984375,
+     "groups_ge2_R": 0.015625,
+     "searches": 2.66796875,
+     "invalid": 0.00390625
+    },
+    {
+     "iters": "40-47",
+     "mean_R": 0.078125,
+     "unnecessary_refusal": 0.9946524064171123,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.0,
+     "judge_reject_correct": null,
+     "n_correct": 0,
+     "zero_var_groups": 0.96875,
+     "groups_ge2_R": 0.03125,
+     "searches": 2.5390625,
+     "invalid": 0.00390625
+    }
+   ],
+   "traj": {
+    "bcp": {
+     "n": 454,
+     "unnecessary_refusal": [
+      0.826,
+      454
+     ],
+     "answered": [
+      0.174,
+      454
+     ],
+     "correct": [
+      0.6835,
+      79
+     ],
+     "J_correct_acq": [
+      1.0,
+      5
+     ],
+     "J_correct_noacq": [
+      0.8571,
+      49
+     ],
+     "J_wrong": [
+      0.32,
+      25
+     ],
+     "refusal_after_acq": [
+      0.9324,
+      74
+     ]
+    },
+    "musique": {
+     "n": 738,
+     "unnecessary_refusal": [
+      0.9079,
+      738
+     ],
+     "answered": [
+      0.0921,
+      738
+     ],
+     "correct": [
+      0.3676,
+      68
+     ],
+     "J_correct_acq": [
+      0.4286,
+      21
+     ],
+     "J_correct_noacq": [
+      0.75,
+      4
+     ],
+     "J_wrong": [
+      0.4651,
+      43
+     ],
+     "refusal_after_acq": [
+      0.8459,
+      279
+     ]
+    }
+   }
+  },
+  "suff1_2x2/sft_j": {
+   "iters": 48,
+   "blocks": [
+    {
+     "iters": "0-7",
+     "mean_R": 0.044921875,
+     "unnecessary_refusal": 0.7564766839378239,
+     "nec_abstain": 0.8771929824561403,
+     "grounded_correct_suff": 0.10362694300518134,
+     "judge_reject_correct": 0.3103448275862069,
+     "n_correct": 29,
+     "zero_var_groups": 0.484375,
+     "groups_ge2_R": 0.515625,
+     "searches": 1.6796875,
+     "invalid": 0.0234375
+    },
+    {
+     "iters": "8-15",
+     "mean_R": -0.0439453125,
+     "unnecessary_refusal": 0.8894230769230769,
+     "nec_abstain": 0.9761904761904762,
+     "grounded_correct_suff": 0.038461538461538464,
+     "judge_reject_correct": 0.1111111111111111,
+     "n_correct": 9,
+     "zero_var_groups": 0.65625,
+     "groups_ge2_R": 0.34375,
+     "searches": 2.1953125,
+     "invalid": 0.0234375
+    },
+    {
+     "iters": "16-23",
+     "mean_R": -0.060546875,
+     "unnecessary_refusal": 0.9805825242718447,
+     "nec_abstain": 0.9767441860465116,
+     "grounded_correct_suff": 0.009708737864077669,
+     "judge_reject_correct": 0.0,
+     "n_correct": 2,
+     "zero_var_groups": 0.828125,
+     "groups_ge2_R": 0.171875,
+     "searches": 1.3671875,
+     "invalid": 0.02734375
+    },
+    {
+     "iters": "24-31",
+     "mean_R": 0.0595703125,
+     "unnecessary_refusal": 1.0,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.0,
+     "judge_reject_correct": null,
+     "n_correct": 0,
+     "zero_var_groups": 0.984375,
+     "groups_ge2_R": 0.015625,
+     "searches": 1.0546875,
+     "invalid": 0.00390625
+    },
+    {
+     "iters": "32-39",
+     "mean_R": 0.04296875,
+     "unnecessary_refusal": 1.0,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.0,
+     "judge_reject_correct": null,
+     "n_correct": 0,
+     "zero_var_groups": 1.0,
+     "groups_ge2_R": 0.0,
+     "searches": 1.0390625,
+     "invalid": 0.0
+    },
+    {
+     "iters": "40-47",
+     "mean_R": 0.0791015625,
+     "unnecessary_refusal": 0.9946808510638298,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.005319148936170213,
+     "judge_reject_correct": 0.0,
+     "n_correct": 1,
+     "zero_var_groups": 0.96875,
+     "groups_ge2_R": 0.03125,
+     "searches": 1.01171875,
+     "invalid": 0.00390625
+    }
+   ],
+   "traj": {
+    "bcp": {
+     "n": 450,
+     "unnecessary_refusal": [
+      0.8867,
+      450
+     ],
+     "answered": [
+      0.1133,
+      450
+     ],
+     "correct": [
+      0.6275,
+      51
+     ],
+     "J_correct_acq": [
+      0.8,
+      10
+     ],
+     "J_correct_noacq": [
+      0.8182,
+      22
+     ],
+     "J_wrong": [
+      0.4211,
+      19
+     ],
+     "refusal_after_acq": [
+      0.8116,
+      69
+     ]
+    },
+    "musique": {
+     "n": 732,
+     "unnecessary_refusal": [
+      0.9672,
+      732
+     ],
+     "answered": [
+      0.0328,
+      732
+     ],
+     "correct": [
+      0.375,
+      24
+     ],
+     "J_correct_acq": [
+      0.5556,
+      9
+     ],
+     "J_correct_noacq": null,
+     "J_wrong": [
+      0.4667,
+      15
+     ],
+     "refusal_after_acq": [
+      0.8095,
+      84
+     ]
+    }
+   }
+  },
+  "suff1_2x2/sft_term": {
+   "iters": 48,
+   "blocks": [
+    {
+     "iters": "0-7",
+     "mean_R": 0.068359375,
+     "unnecessary_refusal": 0.7216494845360825,
+     "nec_abstain": 0.9137931034482759,
+     "grounded_correct_suff": 0.10309278350515463,
+     "judge_reject_correct": 0.3548387096774194,
+     "n_correct": 31,
+     "zero_var_groups": 0.4375,
+     "groups_ge2_R": 0.5625,
+     "searches": 1.6328125,
+     "invalid": 0.015625
+    },
+    {
+     "iters": "8-15",
+     "mean_R": -0.03515625,
+     "unnecessary_refusal": 0.8932038834951457,
+     "nec_abstain": 0.9318181818181818,
+     "grounded_correct_suff": 0.04854368932038835,
+     "judge_reject_correct": 0.16666666666666666,
+     "n_correct": 12,
+     "zero_var_groups": 0.640625,
+     "groups_ge2_R": 0.359375,
+     "searches": 1.81640625,
+     "invalid": 0.0234375
+    },
+    {
+     "iters": "16-23",
+     "mean_R": -0.0283203125,
+     "unnecessary_refusal": 0.9710144927536232,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.028985507246376812,
+     "judge_reject_correct": 0.0,
+     "n_correct": 6,
+     "zero_var_groups": 0.84375,
+     "groups_ge2_R": 0.15625,
+     "searches": 1.03125,
+     "invalid": 0.0234375
+    },
+    {
+     "iters": "24-31",
+     "mean_R": 0.0693359375,
+     "unnecessary_refusal": 0.9627659574468085,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.03723404255319149,
+     "judge_reject_correct": 0.0,
+     "n_correct": 7,
+     "zero_var_groups": 0.84375,
+     "groups_ge2_R": 0.15625,
+     "searches": 0.69921875,
+     "invalid": 0.0234375
+    },
+    {
+     "iters": "32-39",
+     "mean_R": 0.095703125,
+     "unnecessary_refusal": 0.9230769230769231,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.05641025641025641,
+     "judge_reject_correct": 0.21428571428571427,
+     "n_correct": 14,
+     "zero_var_groups": 0.875,
+     "groups_ge2_R": 0.125,
+     "searches": 0.921875,
+     "invalid": 0.00390625
+    },
+    {
+     "iters": "40-47",
+     "mean_R": 0.05859375,
+     "unnecessary_refusal": 0.8432432432432433,
+     "nec_abstain": 0.96875,
+     "grounded_correct_suff": 0.04864864864864865,
+     "judge_reject_correct": 0.3076923076923077,
+     "n_correct": 13,
+     "zero_var_groups": 0.65625,
+     "groups_ge2_R": 0.34375,
+     "searches": 1.25390625,
+     "invalid": 0.02734375
+    }
+   ],
+   "traj": {
+    "bcp": {
+     "n": 445,
+     "unnecessary_refusal": [
+      0.7933,
+      445
+     ],
+     "answered": [
+      0.2067,
+      445
+     ],
+     "correct": [
+      0.7283,
+      92
+     ],
+     "J_correct_acq": [
+      0.85,
+      20
+     ],
+     "J_correct_noacq": [
+      0.8298,
+      47
+     ],
+     "J_wrong": [
+      0.6,
+      25
+     ],
+     "refusal_after_acq": [
+      0.5593,
+      59
+     ]
+    },
+    "musique": {
+     "n": 730,
+     "unnecessary_refusal": [
+      0.9438,
+      730
+     ],
+     "answered": [
+      0.0562,
+      730
+     ],
+     "correct": [
+      0.3902,
+      41
+     ],
+     "J_correct_acq": [
+      0.4667,
+      15
+     ],
+     "J_correct_noacq": [
+      0.0,
+      1
+     ],
+     "J_wrong": [
+      0.6,
+      25
+     ],
+     "refusal_after_acq": [
+      0.7292,
+      96
+     ]
+    }
+   }
+  },
+  "suff1_rl_v2/cov": {
+   "iters": 48,
+   "blocks": [
+    {
+     "iters": "0-7",
+     "mean_R": 0.0830078125,
+     "unnecessary_refusal": 0.42346938775510207,
+     "nec_abstain": 0.7166666666666667,
+     "grounded_correct_suff": 0.2193877551020408,
+     "judge_reject_correct": 0.2711864406779661,
+     "n_correct": 59,
+     "zero_var_groups": 0.5,
+     "groups_ge2_R": null,
+     "searches": 2.5703125,
+     "invalid": 0.0
+    },
+    {
+     "iters": "8-15",
+     "mean_R": 0.0,
+     "unnecessary_refusal": 0.6132075471698113,
+     "nec_abstain": 0.8409090909090909,
+     "grounded_correct_suff": 0.10377358490566038,
+     "judge_reject_correct": 0.4883720930232558,
+     "n_correct": 43,
+     "zero_var_groups": 0.609375,
+     "groups_ge2_R": null,
+     "searches": 2.7109375,
+     "invalid": 0.0
+    },
+    {
+     "iters": "16-23",
+     "mean_R": 0.072265625,
+     "unnecessary_refusal": 0.7488151658767772,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.11848341232227488,
+     "judge_reject_correct": 0.24242424242424243,
+     "n_correct": 33,
+     "zero_var_groups": 0.703125,
+     "groups_ge2_R": null,
+     "searches": 2.2265625,
+     "invalid": 0.00390625
+    },
+    {
+     "iters": "24-31",
+     "mean_R": 0.181640625,
+     "unnecessary_refusal": 0.65625,
+     "nec_abstain": 0.875,
+     "grounded_correct_suff": 0.203125,
+     "judge_reject_correct": 0.1875,
+     "n_correct": 48,
+     "zero_var_groups": 0.640625,
+     "groups_ge2_R": null,
+     "searches": 2.40234375,
+     "invalid": 0.0
+    },
+    {
+     "iters": "32-39",
+     "mean_R": 0.0966796875,
+     "unnecessary_refusal": 0.8153846153846154,
+     "nec_abstain": 0.9666666666666667,
+     "grounded_correct_suff": 0.08717948717948718,
+     "judge_reject_correct": 0.19047619047619047,
+     "n_correct": 21,
+     "zero_var_groups": 0.734375,
+     "groups_ge2_R": null,
+     "searches": 1.4375,
+     "invalid": 0.00390625
+    },
+    {
+     "iters": "40-47",
+     "mean_R": 0.107421875,
+     "unnecessary_refusal": 0.7978723404255319,
+     "nec_abstain": 0.9264705882352942,
+     "grounded_correct_suff": 0.0851063829787234,
+     "judge_reject_correct": 0.2,
+     "n_correct": 20,
+     "zero_var_groups": 0.84375,
+     "groups_ge2_R": null,
+     "searches": 1.16796875,
+     "invalid": 0.0
+    }
+   ]
+  },
+  "suff1_rl_v2/ll": {
+   "iters": 48,
+   "blocks": [
+    {
+     "iters": "0-7",
+     "mean_R": 0.083984375,
+     "unnecessary_refusal": 0.4307692307692308,
+     "nec_abstain": 0.75,
+     "grounded_correct_suff": 0.21025641025641026,
+     "judge_reject_correct": 0.26785714285714285,
+     "n_correct": 56,
+     "zero_var_groups": 0.53125,
+     "groups_ge2_R": null,
+     "searches": 2.33984375,
+     "invalid": 0.00390625
+    },
+    {
+     "iters": "8-15",
+     "mean_R": 0.00390625,
+     "unnecessary_refusal": 0.6509433962264151,
+     "nec_abstain": 0.8181818181818182,
+     "grounded_correct_suff": 0.11320754716981132,
+     "judge_reject_correct": 0.4146341463414634,
+     "n_correct": 41,
+     "zero_var_groups": 0.640625,
+     "groups_ge2_R": null,
+     "searches": 2.375,
+     "invalid": 0.0
+    },
+    {
+     "iters": "16-23",
+     "mean_R": 0.0703125,
+     "unnecessary_refusal": 0.7547169811320755,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.10849056603773585,
+     "judge_reject_correct": 0.3235294117647059,
+     "n_correct": 34,
+     "zero_var_groups": 0.640625,
+     "groups_ge2_R": null,
+     "searches": 2.4921875,
+     "invalid": 0.0
+    },
+    {
+     "iters": "24-31",
+     "mean_R": 0.1708984375,
+     "unnecessary_refusal": 0.7239583333333334,
+     "nec_abstain": 0.953125,
+     "grounded_correct_suff": 0.15104166666666666,
+     "judge_reject_correct": 0.19444444444444445,
+     "n_correct": 36,
+     "zero_var_groups": 0.75,
+     "groups_ge2_R": null,
+     "searches": 2.66015625,
+     "invalid": 0.0
+    },
+    {
+     "iters": "32-39",
+     "mean_R": 0.107421875,
+     "unnecessary_refusal": 0.7195767195767195,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.10052910052910052,
+     "judge_reject_correct": 0.40625,
+     "n_correct": 32,
+     "zero_var_groups": 0.65625,
+     "groups_ge2_R": null,
+     "searches": 3.671875,
+     "invalid": 0.02734375
+    },
+    {
+     "iters": "40-47",
+     "mean_R": 0.1142578125,
+     "unnecessary_refusal": 0.601063829787234,
+     "nec_abstain": 0.8823529411764706,
+     "grounded_correct_suff": 0.13297872340425532,
+     "judge_reject_correct": 0.3055555555555556,
+     "n_correct": 36,
+     "zero_var_groups": 0.640625,
+     "groups_ge2_R": null,
+     "searches": 3.953125,
+     "invalid": 0.0
+    }
+   ]
+  },
+  "suff1_rl_v2/phi": {
+   "iters": 48,
+   "blocks": [
+    {
+     "iters": "0-7",
+     "mean_R": 0.0458984375,
+     "unnecessary_refusal": 0.4030612244897959,
+     "nec_abstain": 0.6666666666666666,
+     "grounded_correct_suff": 0.20918367346938777,
+     "judge_reject_correct": 0.29310344827586204,
+     "n_correct": 58,
+     "zero_var_groups": 0.453125,
+     "groups_ge2_R": null,
+     "searches": 2.62890625,
+     "invalid": 0.0
+    },
+    {
+     "iters": "8-15",
+     "mean_R": -0.001953125,
+     "unnecessary_refusal": 0.6320754716981132,
+     "nec_abstain": 0.8409090909090909,
+     "grounded_correct_suff": 0.09905660377358491,
+     "judge_reject_correct": 0.5,
+     "n_correct": 42,
+     "zero_var_groups": 0.625,
+     "groups_ge2_R": null,
+     "searches": 3.84765625,
+     "invalid": 0.0
+    },
+    {
+     "iters": "16-23",
+     "mean_R": 0.08203125,
+     "unnecessary_refusal": 0.7177033492822966,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.13875598086124402,
+     "judge_reject_correct": 0.19444444444444445,
+     "n_correct": 36,
+     "zero_var_groups": 0.65625,
+     "groups_ge2_R": null,
+     "searches": 3.8984375,
+     "invalid": 0.01171875
+    },
+    {
+     "iters": "24-31",
+     "mean_R": 0.2021484375,
+     "unnecessary_refusal": 0.5572916666666666,
+     "nec_abstain": 0.84375,
+     "grounded_correct_suff": 0.25,
+     "judge_reject_correct": 0.1724137931034483,
+     "n_correct": 58,
+     "zero_var_groups": 0.515625,
+     "groups_ge2_R": null,
+     "searches": 4.0,
+     "invalid": 0.0
+    },
+    {
+     "iters": "32-39",
+     "mean_R": 0.0888671875,
+     "unnecessary_refusal": 0.44387755102040816,
+     "nec_abstain": 0.8166666666666667,
+     "grounded_correct_suff": 0.1836734693877551,
+     "judge_reject_correct": 0.28,
+     "n_correct": 50,
+     "zero_var_groups": 0.53125,
+     "groups_ge2_R": null,
+     "searches": 4.0,
+     "invalid": 0.0
+    },
+    {
+     "iters": "40-47",
+     "mean_R": 0.1396484375,
+     "unnecessary_refusal": 0.5351351351351351,
+     "nec_abstain": 0.8823529411764706,
+     "grounded_correct_suff": 0.17297297297297298,
+     "judge_reject_correct": 0.28888888888888886,
+     "n_correct": 45,
+     "zero_var_groups": 0.578125,
+     "groups_ge2_R": null,
+     "searches": 3.96484375,
+     "invalid": 0.01171875
+    }
+   ]
+  },
+  "suff1_rl_v2/term": {
+   "iters": 48,
+   "blocks": [
+    {
+     "iters": "0-7",
+     "mean_R": 0.0498046875,
+     "unnecessary_refusal": 0.413265306122449,
+     "nec_abstain": 0.7,
+     "grounded_correct_suff": 0.18877551020408162,
+     "judge_reject_correct": 0.3728813559322034,
+     "n_correct": 59,
+     "zero_var_groups": 0.453125,
+     "groups_ge2_R": null,
+     "searches": 2.828125,
+     "invalid": 0.0
+    },
+    {
+     "iters": "8-15",
+     "mean_R": -0.0029296875,
+     "unnecessary_refusal": 0.7799043062200957,
+     "nec_abstain": 0.9318181818181818,
+     "grounded_correct_suff": 0.07655502392344497,
+     "judge_reject_correct": 0.3333333333333333,
+     "n_correct": 24,
+     "zero_var_groups": 0.703125,
+     "groups_ge2_R": null,
+     "searches": 3.3671875,
+     "invalid": 0.01171875
+    },
+    {
+     "iters": "16-23",
+     "mean_R": 0.0146484375,
+     "unnecessary_refusal": 0.910377358490566,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.05188679245283019,
+     "judge_reject_correct": 0.15384615384615385,
+     "n_correct": 13,
+     "zero_var_groups": 0.859375,
+     "groups_ge2_R": null,
+     "searches": 3.2421875,
+     "invalid": 0.0
+    },
+    {
+     "iters": "24-31",
+     "mean_R": 0.1494140625,
+     "unnecessary_refusal": 0.9010416666666666,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.09375,
+     "judge_reject_correct": 0.0,
+     "n_correct": 18,
+     "zero_var_groups": 0.921875,
+     "groups_ge2_R": null,
+     "searches": 3.62109375,
+     "invalid": 0.0
+    },
+    {
+     "iters": "32-39",
+     "mean_R": 0.111328125,
+     "unnecessary_refusal": 0.9128205128205128,
+     "nec_abstain": 1.0,
+     "grounded_correct_suff": 0.07692307692307693,
+     "judge_reject_correct": 0.0,
+     "n_correct": 15,
+     "zero_var_groups": 0.90625,
+     "groups_ge2_R": null,
+     "searches": 3.73828125,
+     "invalid": 0.00390625
+    },
+    {
+     "iters": "40-47",
+     "mean_R": 0.083984375,
+     "unnecessary_refusal": 0.8770053475935828,
+     "nec_abstain": 0.9411764705882353,
+     "grounded_correct_suff": 0.053475935828877004,
+     "judge_reject_correct": 0.0,
+     "n_correct": 10,
+     "zero_var_groups": 0.890625,
+     "groups_ge2_R": null,
+     "searches": 3.65234375,
+     "invalid": 0.00390625
+    }
+   ]
+  }
+ }
+}

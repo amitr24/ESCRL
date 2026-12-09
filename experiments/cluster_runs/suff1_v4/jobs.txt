@@ -1,0 +1,3 @@
+mode full reward v4 cells 184363 grade-bcp 184364 grade-musique 184365
+rerun v4_term_s2 184400 regrade-bcp 184401
+rerun v4_term_s2 184400 regrade-musique 184402

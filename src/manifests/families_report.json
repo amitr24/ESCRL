@@ -1,0 +1,50 @@
+{
+ "seed": 20261204,
+ "cos_threshold": 0.5,
+ "families_total": 811,
+ "multi_member_families": 16,
+ "largest_family": 3,
+ "union_edges": {
+  "shared_evidence": 19,
+  "text_near_dup": 0
+ },
+ "near_dup_pairs": 0,
+ "eval_questions_in_multi_families": 8,
+ "eval_families_crossing_train": [
+  "F106",
+  "F109",
+  "F121",
+  "F422",
+  "F425",
+  "F472"
+ ],
+ "dev_linked_to_eval": [
+  "106",
+  "979",
+  "1092",
+  "1182"
+ ],
+ "allocation_stats": {
+  "design_audit": {
+   "n": 40,
+   "evidence_median": 6,
+   "gold_median": 2
+  },
+  "config_selection": {
+   "n": 41,
+   "evidence_median": 6,
+   "gold_median": 2
+  },
+  "calibration": {
+   "n": 40,
+   "evidence_median": 6,
+   "gold_median": 2
+  }
+ },
+ "eval_stats": {
+  "n": 166,
+  "evidence_median": 6,
+  "gold_median": 2
+ },
+ "dev_allocation_sha256": "6daffb40f6995eb5bd7d5f675bcc968e4f44d02c43aaa5c439de1e6178d1ec10"
+}

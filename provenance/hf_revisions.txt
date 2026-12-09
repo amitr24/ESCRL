@@ -1,0 +1,4 @@
+$HF_HOME/hub/datasets--Tevatron--browsecomp-plus-corpus/refs/main b27b02bc3e45511b8b82a13e6f90ce761df726f6
+$HF_HOME/hub/datasets--Tevatron--browsecomp-plus/refs/main 144cff8e35b5eaef7e526346aa60774a9deb941f
+$HF_HOME/hub/models--openai--gpt-oss-20b/refs/main 6cee5e81ee83917806bbde320786a8fb61efebee
+$HF_HOME/hub/models--Qwen--Qwen3-Embedding-8B/refs/main 1d8ad4ca9b3dd8059ad90a75d4983776a23d44af

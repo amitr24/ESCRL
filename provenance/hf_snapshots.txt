@@ -1,0 +1,15 @@
+# Hugging Face hub snapshots present in $HF_HOME on the cluster (2026-12-09), `<cache dir> <snapshot revision>`.
+# Every revision pinned in src/ (bl_prompts.MODELS, launch_bl1.sh, train_lora.py, d_trainer.py, retrieval/common.py) is present.
+datasets--Tevatron--browsecomp-plus-corpus b27b02bc3e45511b8b82a13e6f90ce761df726f6
+datasets--Tevatron--browsecomp-plus 144cff8e35b5eaef7e526346aa60774a9deb941f
+datasets--voidful--MuSiQue a7d9f9adf6191604fc67cde318ee1a86fcf7babc
+models--declare-lab--trustalign_llama3_8b 44cdf0daafc255499efa337b7fb16d1662a8b243
+models--declare-lab--trustalign_qwen2.5_7b 46f3a92abb10894f769ee4ce6b50b49118c6a5fa
+models--meta-llama--Meta-Llama-3-8B-Instruct 8afb486c1db24fe5011ec46dfbe5b5dccdb575c2
+models--openai--gpt-oss-20b 6cee5e81ee83917806bbde320786a8fb61efebee
+models--PeterJinGo--SearchR1-nq_hotpotqa_train-qwen2.5-7b-em-ppo 713cbe32f48a45a855da9cd09a0d980c2e3166e6
+models--Qwen--Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28
+models--Qwen--Qwen2.5-7B d149729398750b98c0af14eb82c78cfe92750796
+models--Qwen--Qwen3-Embedding-8B 1d8ad4ca9b3dd8059ad90a75d4983776a23d44af
+models--ren258--ARENA-Qwen-7B 39e14783e6339c0f62167a425fbd55f7681bf64b
+models--zfj1998--AWA-RL 1c6f6e52706a024ad522667760855d0c7b40675d

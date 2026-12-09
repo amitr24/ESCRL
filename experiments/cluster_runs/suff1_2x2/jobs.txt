@@ -1,0 +1,3 @@
+mode full sft 184225 base-cells 184226 sft-cells 184227 pre-base 184228 pre-sft 184229 grade-bcp 184230 grade-musique 184231
+rerun sft_term 184254 regrade-bcp 184255
+rerun sft_term 184254 regrade-musique 184256
